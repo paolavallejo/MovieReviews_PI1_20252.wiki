@@ -1,64 +1,136 @@
-<!--  ===== wiki/Deliverables.md =====  -->
-# Deliverable&nbsp;1 – Movie Reviews
+# Deliverable 1 – Movie Reviews (Project Definition)
 
-[[TOC]]
+## 1  Introduction  
 
-## 1  Introduction
-Movie Reviews is a **mini-web-app** built with Django, HTML and Bootstrap.  
-Its single purpose is to show students the core workflow of modern web-development: MVC patterns, GitHub flow, continuous documentation, and agile weeklies. The code base is tiny on purpose and avoids any sensitive data.
+Movie Reviews is a lightweight web platform where people can publish short opinions
+about classic and contemporary films, discover new titles, and follow other users’
+recommendations.
 
-## 2  Project Q & A
+### 1.1  Product perspective  
+Movie Reviews is a **self-contained, small-footprint** solution built with Django 5 and
+Bootstrap 5.  
+The codebase is intentionally compact (≈ 600 LOC) so it can be deployed, audited, and
+extended quickly.
 
-| # | Question | Short answer |
-|---|----------|--------------|
-|1 | **Project Name** | *Movie Reviews* |
-|2 | **Team** | Paola Vallejo (Product Owner / Lead Dev) · José Alejandro Duque (Developer) |
-|3 | **Purpose** | Provide a super-simple Django example for education, focused on movie reviews |
-|4 | **Planned Features** | List movies · View details · Add review · Edit / delete own review · Basic search |
-|5 | **Top 5 for demo** | View list · Detail page · Sign-up / log-in · Add review · Delete review |
-|6 | **Target English level** | B1 – B2 |
-|7 | **Usage scenario** | Students fork, run locally, and practise pull-requests |
-|8 | **External deps** | Django 5, Bootstrap 5, Pillow; later AWS (S3) & ChatGPT API |
-|9 | **Data sensitivity** | None – demo data only |
-|10| **Performance goal** | Page loads < 1 s and handles ±50 concurrent users |
-|11| **Current model** | `Movie(title: str[100], description: Text, image: ImageField, url: URL)` |
-|12| **Integrity rules** | Title unique · URL optional · Image max 2 MB |
-|13| **Usability goals** | Responsive down to 360 px · WCAG AA contrast |
-|14| **Other qualities** | KISS code · MIT licence · Easy to deploy |
-|15| **References** | Django docs, Bootstrap docs, GitHub wiki guide (see bottom) |
-|16| **Demo video** | *TBD – will be linked here* |
+* **Deployment context**  Runs in any Python 3.12 container (Docker or local venv).  
+* **Interfaces**  HTTP/REST for data; responsive HTML + CSS for users.  
+* **External services (future)**  Amazon S3 for media storage and OpenAI (ChatGPT) for
+  smart recommendations.  
+* **Resource footprint**  < 200 MB RAM and < 50 MB disk on a small cloud VM.  
+* **Data scope**  Only public movie data and non-sensitive user reviews are stored.  
 
-## 3  Functional Requirements (user stories)
+### 1.2  Product functions  
+* List all movies.  
+* Show details with poster and description.  
+* Register / log-in / log-out.  
+* Add **one** review per user & movie.  
+* Edit or delete own review.  
+* Search by title.  
+* (Future) Ask ChatGPT for a quick film summary.  
 
-| ID | As a… | I want to… | So that… | Priority |
-|----|-------|-----------|----------|----------|
-|F-01| Visitor | browse a list of movies | I can pick one to read | Must |
-|F-02| Visitor | open a movie detail page | see full info & reviews | Must |
-|F-03| User | sign up and log in | I can add reviews | Must |
-|F-04| User | create one review per movie | share my opinion | Must |
-|F-05| User | edit or delete *my* review | correct or remove it | Should |
-|F-06| Visitor | search by title keyword | find movies faster | Could |
+### 1.3  User characteristics  
+The main audience is casual movie enthusiasts who want a simple place to browse films
+and share opinions. The site is readable at English B1-B2 level and follows WCAG AA
+contrast guidelines for accessibility.
 
-*(The table continues up to F-10; low-priority items are left for later.)*
+### 1.4  Limitations  
+* **Security**  No personal data beyond login credentials; CSRF is always enabled.  
+* **Connectivity**  The app needs internet only for package install; core features work
+  offline in local deployments.  
+* **Scope**  Only movies and text reviews—no ratings, genres, or payments in this
+  release.  
+* **Performance**  Designed for ≤ 50 concurrent users with < 1 s median page load.  
 
-## 4  Non-Functional Requirements
+---
 
-| ID | Category | Requirement |
-|----|----------|-------------|
-|NF-01| Performance | < 1 s TTFB for HTML pages |
-|NF-02| Security | CSRF enabled; no hard-coded secrets |
-|NF-03| Reliability | 99 % uptime during lab sessions |
-|NF-04| Portability | Runs on any Python 3.12 environment |
-|NF-05| Maintainability | PEP-8 + pre-commit; max file cyclomatic = 10 |
+## 2  References  
 
-## 5  Traceability Matrix (excerpt)
+| # | Source | Short note |
+|---|--------|------------|
+|1 | **Django Generic Views** – docs.djangoproject.com | Base for `ListView` / `DetailView` |
+|2 | **Bootstrap 5 Components** – getbootstrap.com | UI styling |
+|3 | **ISO/IEC/IEEE 29148** | Requirements-engineering guidance |
+|4 | **WCAG 2.1 – Contrast AA** | Accessibility target |
+|5 | **OpenAI Chat Completions API** | Planned AI add-on |
+|6 | **AWS S3 – Getting Started** | Future media storage |
+|7 | **Pillow ≥ 10.0 Docs** | Required by `ImageField` |
+|8 | **PEP 8 Style Guide** | Coding conventions |
+|9 | **Django CSRF Protection** | Built-in security |
+|10| **GitHub Markdown / Wiki Syntax** | Documentation format |
 
-| Requirement | Code / Artifact |
-|-------------|-----------------|
-|F-01&nbsp;List movies | `movies/views.py::MovieListView` |
-|F-02&nbsp;Detail view | `movies/views.py::MovieDetailView` |
-|F-03&nbsp;Sign-up | `users/views.py::SignUpView` |
-|NF-02&nbsp;Security | `settings.py` → `SECURE_*` flags |
+---
 
-## 6  References  
-[Django generic views]:contentReference[oaicite:0]{index=0} · [Bootstrap intro]:contentReference[oaicite:1]{index=1} · [GitHub wiki syntax]:contentReference[oaicite:2]{index=2} · [Stand-up 3-questions]:contentReference[oaicite:3]{index=3} · [AWS Free Tier]:contentReference[oaicite:4]{index=4} · [MDN Django tutorial]:contentReference[oaicite:5]{index=5}
+## 3  Specific Requirements  
+
+> The requirements follow ISO/IEC/IEEE 29148.  
+> **Functional (FR)**, **Usability (UR)**, **Logical Data (LDR)**, and **Design
+> Constraints (DC)** are in separate tables for easy traceability.
+
+### 3.1  Functional Requirements (FR) – MoSCoW Prioritisation  
+
+| Code | Requirement | Priority |
+|------|-------------|----------|
+|FR1  | The system **shall show** a clear error message when a login attempt fails. | Should Have |
+|FR2  | The system **shall display** the most recent reviews on the home page. | Could Have |
+|FR3  | A logged-in user **shall mark** a movie as favourite. | Could Have |
+|FR4  | After any change, the system **shall refresh** the list of reviews without a full page reload. | Could Have |
+|FR5  | The site **shall include** an “About the Developers” information section. | Could Have |
+|FR6  | New visitors **shall register** an account (sign-up). | Should Have |
+|FR9  | A logged-in user **shall update** (edit) an existing review stored in the database. | Could Have |
+|FR10 | The app **shall list** all movies available in the catalogue. | Must Have |
+|FR11 | The system **shall provide** a basic registration page with minimal required fields. | Should Have |
+|FR14 | A logged-in user **shall create** a new textual review for a selected movie. | Should Have |
+|FR15 | Users **shall log in** with their credentials. | Should Have |
+|FR16 | Users **shall log out** and end their session. | Could Have |
+|FR17 | Visitors **shall search** for movies by exact or partial name. | Must Have |
+|FR18 | Visitors **could search** for movies using semantic similarity (AI-based). | Could Have |
+|FR19 | *Reading a credit card from a physical POS terminal* – **out of scope**. | Won’t Have |
+
+*(Numbers follow the original MoSCoW board; skipped numbers are unused.)*
+
+### 3.2  Usability Requirements (UR)  
+
+| Code | Requirement | Metric |
+|------|-------------|--------|
+|UR-01| Pages **shall load** in < 1 s on a 10 Mbps connection. | Lighthouse ≥ 90 |
+|UR-02| Colour contrast **shall meet** WCAG AA ≥ 4.5 : 1. | Automated audit pass |
+|UR-03| All buttons **shall include** `aria-label` attributes. | axe DevTools 0 violations |
+|UR-04| Site **shall be** fully usable on 360 × 640 px screens. | No horizontal scroll |
+|UR-05| Forms **shall focus** the first invalid field on error. | User test success |
+
+### 3.3  Logical Database Requirements (LDR)  
+
+| Code | Requirement |
+|------|-------------|
+|LDR-01| A **Movie** has *id*, *title*, *description*, *image_path*, *url*. |
+|LDR-02| A **Review** stores *id*, *movie_id (FK)*, *user_id (FK)*, *text*, *created_at*. |
+|LDR-03| `Movie.title` **shall be unique** and indexed. |
+|LDR-04| One user **may write** max 1 review per movie (`unique_together`). |
+|LDR-05| Images **shall not exceed** 2 MB; larger uploads are rejected. |
+
+### 3.4  Design Constraints (DC)  
+
+| Code | Constraint |
+|------|------------|
+|DC-01| Code **shall follow** PEP 8 and use pre-commit hooks. |
+|DC-02| CSRF middleware **shall stay** enabled site-wide. |
+|DC-03| Licence **shall be** MIT to encourage reuse. |
+|DC-04| Only open-source packages **may be** added without prior approval. |
+|DC-05| Deployment **shall run** on any Python 3.12 container (Docker/VM). |
+
+---
+
+## 4  Video  
+
+*URL will be added here (5 – 7 min; all members appear).*
+
+---
+
+## 5  Project Management  
+
+* Requirements are tracked as GitHub Issues and linked to commits.  
+* Weekly progress reports are recorded in `/wiki/Weeklies/`.  
+* Retrospectives follow a *Continue / Start / Stop* format in `/wiki/Retrospectives.md`.  
+* Additional deliverables (diagrams, code reviews) are stored as separate wiki pages.  
+
+---
