@@ -66,37 +66,39 @@ contrast guidelines for accessibility.
 > **Functional (FR)**, **Usability (UR)**, **Logical Data (LDR)**, and **Design
 > Constraints (DC)** are in separate tables for easy traceability.
 
-### 3.1  Functional Requirements (FR) – MoSCoW Prioritisation  
+### 3.1 Functional Requirements (FR) – MoSCoW Prioritisation  
 
-| Code | Requirement | Priority |
-|------|-------------|----------|
+| Code | Requirement (English) | Priority |
+|------|-----------------------|----------|
 |FR1  | The system **shall show** a clear error message when a login attempt fails. | Should Have |
 |FR2  | The system **shall display** the most recent reviews on the home page. | Could Have |
 |FR3  | A logged-in user **shall mark** a movie as favourite. | Could Have |
 |FR4  | After any change, the system **shall refresh** the list of reviews without a full page reload. | Could Have |
-|FR5  | The site **shall include** an “About the Developers” information section. | Could Have |
-|FR6  | New visitors **shall register** an account (sign-up). | Should Have |
-|FR9  | A logged-in user **shall update** (edit) an existing review stored in the database. | Could Have |
-|FR10 | The app **shall list** all movies available in the catalogue. | Must Have |
-|FR11 | The system **shall provide** a basic registration page with minimal required fields. | Should Have |
-|FR14 | A logged-in user **shall create** a new textual review for a selected movie. | Should Have |
-|FR15 | Users **shall log in** with their credentials. | Should Have |
-|FR16 | Users **shall log out** and end their session. | Could Have |
-|FR17 | Visitors **shall search** for movies by exact or partial name. | Must Have |
-|FR18 | Visitors **could search** for movies using semantic similarity (AI-based). | Could Have |
-|FR19 | *Reading a credit card from a physical POS terminal* – **out of scope**. | Won’t Have |
+|FR5  | The application **could display** information about its developers. | Could Have |
+|FR6  | The web application **shall support** user authentication, including sign-up. | Should Have |
+|FR7  | The system **should display** the most recent news first on the news page. | Should Have |
+|FR8  | The web application **could allow** users to edit their profile information. | Could Have |
+|FR9  | The application **shall update** movie reviews in the database. | Could Have |
+|FR10 | The application **shall display** all movies in the catalogue. | Must Have |
+|FR11 | The application **shall show** a basic sign-up page. | Should Have |
+|FR12 | *If logged in,* the application **should let** a user delete a movie review. | Should Have |
+|FR13 | *If logged in,* the application **should let** a user update a movie review. | Should Have |
+|FR14 | *If logged in,* the application **should let** a user create a movie review. | Should Have |
+|FR15 | The application **shall let** users log in. | Must Have |
+|FR16 | The application **shall let** users log out. | Must Have |
+|FR17 | The application **shall let** users search movies by exact or partial name. | Must Have |
+|FR18 | The application **should let** users search movies by semantic similarity (AI). | Could Have |
+|FR19 | The application **could read** a valid credit card from a branch’s POS terminal. | Won’t Have |
 
-*(Numbers follow the original MoSCoW board; skipped numbers are unused.)*
 
-### 3.2  Usability Requirements (UR)  
 
-| Code | Requirement | Metric |
-|------|-------------|--------|
-|UR-01| Pages **shall load** in < 1 s on a 10 Mbps connection. | Lighthouse ≥ 90 |
-|UR-02| Colour contrast **shall meet** WCAG AA ≥ 4.5 : 1. | Automated audit pass |
-|UR-03| All buttons **shall include** `aria-label` attributes. | axe DevTools 0 violations |
-|UR-04| Site **shall be** fully usable on 360 × 640 px screens. | No horizontal scroll |
-|UR-05| Forms **shall focus** the first invalid field on error. | User test success |
+### 3.2 Non-Functional Requirements (NFR)  
+
+| Code | Category | Requirement | Acceptance Criterion |
+|------|----------|-------------|----------------------|
+|NFR-01| Performance | **User authentication shall complete within 5 seconds under normal conditions.** | 90 % of login attempts measured over 1 hour are ≤ 5 s round-trip |
+
+
 
 ### 3.3  Logical Database Requirements (LDR)  
 
