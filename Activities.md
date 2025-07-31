@@ -1,5 +1,4 @@
 <!--  ===== wiki/Activities.md =====  -->
-# Activities
 
 ## 1  Working Team
 
