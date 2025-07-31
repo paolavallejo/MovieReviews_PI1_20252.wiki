@@ -1,5 +1,4 @@
 <!--  ===== wiki/Retrospectives.md =====  -->
-# Retrospectives
 
 | Sprint | What went well | What can improve | Action items |
 |--------|---------------|------------------|--------------|
