@@ -12,11 +12,7 @@
 
 ## 2  Product Vision Board
 
-![Vision Board](assets/vision-board.png)
-
-> *This is an illustrative (not a complete) example* – as shown in the original PNG.
-
----
+<img width="1055" height="470" alt="image" src="https://github.com/user-attachments/assets/f9d5f381-18f7-48f5-bb41-5c2964a87390" />
 
 ## 3  Requirements Prioritisation (MoSCoW)
 
