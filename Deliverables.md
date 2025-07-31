@@ -68,27 +68,27 @@ contrast guidelines for accessibility.
 
 ### 3.1 Functional Requirements (FR) – MoSCoW Prioritisation  
 
-| Code | Requirement (English) | Priority |
-|------|-----------------------|----------|
-|FR1  | The system **shall show** a clear error message when a login attempt fails. | Should Have |
-|FR2  | The system **shall display** the most recent reviews on the home page. | Could Have |
-|FR3  | A logged-in user **shall mark** a movie as favourite. | Could Have |
-|FR4  | After any change, the system **shall refresh** the list of reviews without a full page reload. | Could Have |
-|FR5  | The application **could display** information about its developers. | Could Have |
-|FR6  | The web application **shall support** user authentication, including sign-up. | Should Have |
-|FR7  | The system **should display** the most recent news first on the news page. | Should Have |
-|FR8  | The web application **could allow** users to edit their profile information. | Could Have |
-|FR9  | The application **shall update** movie reviews in the database. | Could Have |
-|FR10 | The application **shall display** all movies in the catalogue. | Must Have |
-|FR11 | The application **shall show** a basic sign-up page. | Should Have |
-|FR12 | *If logged in,* the application **should let** a user delete a movie review. | Should Have |
-|FR13 | *If logged in,* the application **should let** a user update a movie review. | Should Have |
-|FR14 | *If logged in,* the application **should let** a user create a movie review. | Should Have |
-|FR15 | The application **shall let** users log in. | Must Have |
-|FR16 | The application **shall let** users log out. | Must Have |
-|FR17 | The application **shall let** users search movies by exact or partial name. | Must Have |
-|FR18 | The application **should let** users search movies by semantic similarity (AI). | Could Have |
-|FR19 | The application **could read** a valid credit card from a branch’s POS terminal. | Won’t Have |
+| Code | Requirement (exact wording) | Priority |
+|------|----------------------------|----------|
+| FR1  | IF the user enters incorrect credentials during login THEN THE system SHALL display an authentication error message | Must |
+| FR2  | WHILE a user is on the movie details page THE system SHALL display the most recent reviews for that movie | Must |
+| FR3  | IN CASE the "Watch Again" action IS INCLUDED THE Movie Reviews application SHALL PROVIDE the user WITH THE ABILITY TO mark a movie as a favorite indicating their appreciation for the movie | Must |
+| FR4  | AFTER a user submits a new review THE system SHALL update the movie's review list with the new entry | Must |
+| FR5  | THE Movie Reviews application COULD display information about its developers | Could |
+| FR6  | THE web application SHALL support user authentication including sign-up functionality | Must |
+| FR7  | THE system SHOULD display the most recent news first on the news page | Should |
+| FR8  | THE web application COULD PROVIDE THE users WITH THE ABILITY TO edit their profile information | Could |
+| FR9  | THE Movie Reviews application SHALL update movie reviews in the database | Must |
+| FR10 | THE Movie Reviews application SHALL display all movies | Must |
+| FR11 | THE Movie Reviews application shall display a basic signup page | Must |
+| FR12 | IF the user is logged in, THEN THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO delete a movie review | Should |
+| FR13 | IF the user is logged in, THEN THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO update a movie review | Should |
+| FR14 | IF the user is logged in, THEN THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO create a movie review | Should |
+| FR15 | THE Movie Reviews application SHALL PROVIDE THE user WITH THE ABILITY TO login to the application | Must |
+| FR16 | THE Movie Reviews application SHALL PROVIDE THE user WITH THE ABILITY TO logout from the application | Must |
+| FR17 | THE Movie Reviews application SHALL PROVIDE THE user WITH THE ABILITY TO search movies by name | Must |
+| FR18 | THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO search movies by semantic similarity | Should |
+| FR19 | THE Movie Reviews app COULD be able to read a valid credit card from a branch's dataphone | Could |
 
 
 
@@ -128,11 +128,3 @@ contrast guidelines for accessibility.
 
 ---
 
-## 5  Project Management  
-
-* Requirements are tracked as GitHub Issues and linked to commits.  
-* Weekly progress reports are recorded in `/wiki/Weeklies/`.  
-* Retrospectives follow a *Continue / Start / Stop* format in `/wiki/Retrospectives.md`.  
-* Additional deliverables (diagrams, code reviews) are stored as separate wiki pages.  
-
----
