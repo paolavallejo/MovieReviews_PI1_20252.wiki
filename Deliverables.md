@@ -2,7 +2,7 @@
 
 ## 1  Introduction  
 
-Movie Reviews is a lightweight web platform where people can publish short opinions
+Movie Reviews is a lightweight web application where people can publish short opinions
 about classic and contemporary films, discover new titles, and follow other users’
 recommendations.
 
