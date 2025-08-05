@@ -1,5 +1,5 @@
 <!--  ===== wiki/Weeklies/Weekly-2025-07-28.md =====  -->
-# Weekly 1 – 28 Jul 2025
+# Weekly 1 – 23 Jul 2025
 
 ## Questions & Answers
 
