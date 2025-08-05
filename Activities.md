@@ -15,7 +15,7 @@
 
 ## 3  Requirements Prioritisation (MoSCoW)
 
-| ID| Requirement (English) | Priority |
+| ID| Functionality / Characteristic| Priority |
 |------|-----------------------|----------|
 | FR1  | Display an authentication-error message. | Must |
 | FR2  | Display the most-recent reviews for a movie. | Must |
