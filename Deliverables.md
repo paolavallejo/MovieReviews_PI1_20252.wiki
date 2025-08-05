@@ -2,12 +2,10 @@
 
 ## 1  Introduction  
 
+### 1.1  Product perspective  
 Movie Reviews is a lightweight web application where people can publish short opinions
 about classic and contemporary films, discover new movies, and follow other users’
-recommendations.
-
-### 1.1  Product perspective  
-Movie Reviews is a **self-contained, small-footprint** solution built with Django 5 and
+recommendations. Movie Reviews is a **self-contained, small-footprint** solution built with Django 5 and
 Bootstrap 5.  
 The codebase is intentionally compact (≈ 600 LOC) so it can be deployed, audited, and
 extended quickly.
