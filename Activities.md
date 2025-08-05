@@ -2,7 +2,7 @@
 
 ## 1  Working Team
 
-| Name | GitHub | Role |
+| Name | GitHub | Role (Sprint 1)|
 |------|--------|------|
 | **Paola Vallejo** | `@paolavallejo` | Product Owner / Lead Dev |
 | **José Alejandro Duque** | `@joseduquep` | Developer |
@@ -15,27 +15,27 @@
 
 ## 3  Requirements Prioritisation (MoSCoW)
 
-| Code | Requirement (English) | Priority |
+| ID| Requirement (English) | Priority |
 |------|-----------------------|----------|
 | FR1  | Display an authentication-error message. | Must |
-| FR2  | While a user is on the movie-details page, **the system shall display** the most-recent reviews for that movie. | Must |
-| FR3  | In case the “Watch Again” action is included, **the application shall let** the user mark a movie as favourite. | Must |
-| FR4  | After a user submits a new review, **the system shall update** the movie’s review list with the new entry. | Must |
-| FR5  | The application **could display** information about its developers. | Could |
-| FR6  | The web application **shall support** user authentication, including sign-up. | Must |
-| FR7  | The system **should display** the most-recent news first on the news page. | Should |
-| FR8  | The web application **could let** users edit their profile information. | Could |
-| FR9  | The application **shall update** movie reviews in the database. | Must |
-| FR10 | The application **shall display** all movies in the catalogue. | Must |
-| FR11 | The application **shall show** a basic sign-up page. | Must |
-| FR12 | *If logged in,* the application **should let** a user delete a movie review. | Should |
-| FR13 | *If logged in,* the application **should let** a user update a movie review. | Should |
-| FR14 | *If logged in,* the application **should let** a user create a movie review. | Should |
-| FR15 | The application **shall let** users log in. | Must |
-| FR16 | The application **shall let** users log out. | Must |
-| FR17 | The application **shall let** users search movies by name. | Must |
-| FR18 | The application **should let** users search movies by semantic similarity. | Should |
-| FR19 | The application **could read** a valid credit card from a branch’s POS terminal. | Won’t (now) |
+| FR2  | Display the most-recent reviews for a movie. | Must |
+| FR3  | Mark a movie as favourite. | Must |
+| FR4  | Update the movie’s review list. | Must |
+| FR5  | Display information about the app developers. | Could |
+| FR6  | Sign-up. | Must |
+| FR7  | Display the most-recent news on the news page. | Should |
+| FR8  | Edit their user profile. | Could |
+| FR9  | Update movie reviews in the database. | Must |
+| FR10 | Display all movies. | Must |
+| FR11 | Show a basic sign-up page. | Must |
+| FR12 | Delete a movie review. | Should |
+| FR13 | Update a movie review. | Should |
+| FR14 | Create a movie review. | Should |
+| FR15 | Log in. | Must |
+| FR16 | Log out. | Must |
+| FR17 | Search movies by name. | Must |
+| FR18 | Search movies by semantic similarity. | Should |
+| FR19 | Read a valid credit card from a branch’s POS terminal. | Won’t (now) |
 
 ## 4  Requirements Specification (Using template)
 
