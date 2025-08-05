@@ -3,7 +3,7 @@
 ## 1  Introduction  
 
 Movie Reviews is a lightweight web application where people can publish short opinions
-about classic and contemporary films, discover new titles, and follow other users’
+about classic and contemporary films, discover new movies, and follow other users’
 recommendations.
 
 ### 1.1  Product perspective  
