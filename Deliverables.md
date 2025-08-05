@@ -20,15 +20,14 @@ extended quickly.
 * List all movies.  
 * Show details with poster and description.  
 * Register / log-in / log-out.  
-* Add **one** review per user & movie.  
+* Add reviews.  
 * Edit or delete own review.  
 * Search by title.  
-* (Future) Ask ChatGPT for a quick film summary.  
+* Search by topic.  
 
 ### 1.3  User characteristics  
 The main audience is casual movie enthusiasts who want a simple place to browse films
-and share opinions. The site is readable at English B1-B2 level and follows WCAG AA
-contrast guidelines for accessibility.
+and share opinions. 
 
 ### 1.4  Limitations  
 * **Security**  No personal data beyond login credentials; CSRF is always enabled.  
@@ -59,13 +58,9 @@ contrast guidelines for accessibility.
 
 ## 3  Specific Requirements  
 
-> The requirements follow ISO/IEC/IEEE 29148.  
-> **Functional (FR)**, **Usability (UR)**, **Logical Data (LDR)**, and **Design
-> Constraints (DC)** are in separate tables for easy traceability.
+### 3.1 Functional Requirements (FR)  
 
-### 3.1 Functional Requirements (FR) – MoSCoW Prioritisation  
-
-| Code | Requirement (exact wording) | Priority |
+| ID   | Requirement (exact wording) | Priority |
 |------|----------------------------|----------|
 | FR1  | IF the user enters incorrect credentials during login THEN THE system SHALL display an authentication error message | Must |
 | FR2  | WHILE a user is on the movie details page THE system SHALL display the most recent reviews for that movie | Must |
@@ -87,15 +82,11 @@ contrast guidelines for accessibility.
 | FR18 | THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO search movies by semantic similarity | Should |
 | FR19 | THE Movie Reviews app COULD be able to read a valid credit card from a branch's dataphone | Could |
 
-
-
 ### 3.2 Non-Functional Requirements (NFR)  
 
-| Code | Category | Requirement | Acceptance Criterion |
+| ID | Category | Requirement | Acceptance Criterion |
 |------|----------|-------------|----------------------|
-|NFR-01| Performance | **User authentication shall complete within 5 seconds under normal conditions.** | 90 % of login attempts measured over 1 hour are ≤ 5 s round-trip |
-
-
+|NFR-01| Performance | **User authentication shall complete within 5 seconds under normal conditions** | 90 % of login attempts measured over 1 hour are ≤ 5 s round-trip |
 
 ### 3.3  Logical Database Requirements (LDR)  
 
@@ -116,6 +107,8 @@ contrast guidelines for accessibility.
 |DC-03| Licence **shall be** MIT to encourage reuse. |
 |DC-04| Only open-source packages **may be** added without prior approval. |
 |DC-05| Deployment **shall run** on any Python 3.12 container (Docker/VM). |
+|DC-06| The site is readable at English B1-B2 level and follows WCAG AA
+contrast guidelines for accessibility. |
 
 ---
 
