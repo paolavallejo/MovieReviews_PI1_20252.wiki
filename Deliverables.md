@@ -5,15 +5,14 @@
 ### 1.1  Product perspective  
 Movie Reviews is a lightweight web application where people can publish short opinions
 about classic and contemporary films, discover new movies, and follow other users’
-recommendations. Movie Reviews is a **self-contained, small-footprint** solution built with Django 5 and
+recommendations. Movie Reviews is a solution built with Django 5 and
 Bootstrap 5.  
 The codebase is intentionally compact (≈ 600 LOC) so it can be deployed, audited, and
 extended quickly.
 
-* **Deployment context**  Runs in any Python 3.12 container (Docker or local venv).  
+* **Deployment context (future)**  Runs in any Python 3.12 container (Docker or local venv).  
 * **Interfaces**  HTTP/REST for data; responsive HTML + CSS for users.  
-* **External services (future)**  Amazon S3 for media storage and OpenAI (ChatGPT) for
-  smart recommendations.  
+* **External services (future)**  OpenAI (ChatGPT) for smart recommendations.  
 * **Resource footprint**  < 200 MB RAM and < 50 MB disk on a small cloud VM.  
 * **Data scope**  Only public movie data and non-sensitive user reviews are stored.  
 
