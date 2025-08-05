@@ -11,7 +11,7 @@
 
 
 <!--  ===== wiki/Weeklies/Weekly-2025-08-04.md =====  -->
-# Weekly 2 – 04 Aug 2025
+# Weekly 2 – 30 Jul 2025
 
 ## Questions & Answers
 
