@@ -90,7 +90,7 @@ and share opinions.
 
 ### 3.3  Logical Database Requirements (LDR)  
 
-| Code | Requirement |
+| ID | Requirement |
 |------|-------------|
 |LDR-01| A **Movie** has *id*, *title*, *description*, *image_path*, *url*. |
 |LDR-02| A **Review** stores *id*, *movie_id (FK)*, *user_id (FK)*, *text*, *created_at*. |
@@ -100,15 +100,14 @@ and share opinions.
 
 ### 3.4  Design Constraints (DC)  
 
-| Code | Constraint |
+| ID | Constraint |
 |------|------------|
 |DC-01| Code **shall follow** PEP 8 and use pre-commit hooks. |
 |DC-02| CSRF middleware **shall stay** enabled site-wide. |
 |DC-03| Licence **shall be** MIT to encourage reuse. |
 |DC-04| Only open-source packages **may be** added without prior approval. |
 |DC-05| Deployment **shall run** on any Python 3.12 container (Docker/VM). |
-|DC-06| The site is readable at English B1-B2 level and follows WCAG AA
-contrast guidelines for accessibility. |
+|DC-06| The site is readable at English B1-B2 level and follows WCAG AA contrast guidelines for accessibility. |
 
 ---
 
