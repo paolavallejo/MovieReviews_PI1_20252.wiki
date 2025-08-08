@@ -113,7 +113,66 @@ and share opinions.
 
 ## 4  Video  
 
-*URL will be added here (5 – 7 min; all members appear).*
+<!-- ===== wiki/Video-Script-Dialogue.md ===== -->
+## MovieReviews – 4-Minute Video Script  
+
+---
+
+## 0:00-0:15 – Opening & Project Name
+**Paola:** *Hi, we’re excited to present **MovieReviews*** – a fresh take on discovering great films.  
+**José:** *Think of it as the simplest place to browse movies and share bite-sized reviews.*
+
+---
+
+## 0:15-1:00 – Problem / Opportunity / Need
+**Paola:** *Movie lovers waste time hopping between cluttered sites that mix ads, spoilers, and endless ratings.*  
+**José:** *They just want quick, reliable opinions and an easy way to decide what to watch next.*  
+**Paola:** *Our opportunity is clear: give fans a lightweight hub focused on concise, trustworthy reviews.*  
+
+---
+
+## 1:00-1:15 – Team Introduction
+**José:** *We’re a two-person team:*  
+&nbsp;&nbsp;• *Paola Vallejo – Product & UX*  
+&nbsp;&nbsp;• *Jose Duque – Backend & DevOps*  
+**Paola:** *Together we keep the codebase lean, the UI clean, and deployments effortless.*
+
+---
+
+## 1:15-2:15 – Proposed Solution / Value Proposal
+**José:** *MovieReviews is built on Django 5 and Bootstrap 5 – under 600 lines of code, so it’s fast to audit and extend.*  
+**Paola:** *Users can list every movie, open a detail page, and post a one-paragraph review – no clutter, no spoilers.*  
+**José:** *Future releases plug in OpenAI to suggest films you’ll probably love, based on your own tastes.*  
+**Paola:** *Our value: clear opinions, instant load times, and a roadmap that scales without bloat.*
+
+---
+
+## 2:15-3:45 – Top 12 Functional Requirements (Rapid-Fire Format)
+**Paola (Must haves):**  
+1. *Secure sign-up, login, and logout*  
+2. *Full movie catalog always visible*  
+3. *Search movies by name on the fly*  
+4. *Detail page shows the latest reviews first*  
+5. *Submit a review and watch it appear instantly*  
+6. *Authentication errors display clear feedback*  
+
+**José (Should / Could):**  
+7. *Edit or delete your own review*  
+8. *Mark favorites with “Watch Again”*  
+9. *News page lists updates newest-to-oldest*  
+10. *Profile editing (future)*  
+11. *Semantic search by similarity (future)*  
+12. *Admin dashboard to manage content*  
+
+*(Each item appears as a quick on-screen graphic while spoken.)*
+
+---
+
+## 3:45-4:00 – Call to Action & Closing
+**Paola:** *We’re now coding Sprint 1 and inviting early testers.*  
+**José:** *Check the repo, star it, and tell us which feature you want next.*  
+**Both:** *Thanks for watching – and happy movie hunting with **MovieReviews**!*  
+
 
 ---
 
