@@ -82,21 +82,30 @@ and share opinions.
 | FR18 | THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO search movies by semantic similarity | Should |
 | FR19 | THE Movie Reviews app COULD be able to read a valid credit card from a branch's dataphone | Could |
 
-### 3.2 Non-Functional Requirements (NFR)  
+### 3.2 Usability requirements
 
-| ID | Category | Requirement | Acceptance Criterion |
-|------|----------|-------------|----------------------|
-|NFR-01| Performance | **User authentication shall complete within 5 seconds under normal conditions** | 90 % of login attempts measured over 1 hour are ≤ 5 s round-trip |
-
-### 3.3  Logical Database Requirements (LDR)  
-
-| ID | Requirement |
+| ID    | Requirement |
 |------|-------------|
-|LDR-01| A **Movie** has *id*, *title*, *description*, *image_path*, *url*. |
-|LDR-02| A **Review** stores *id*, *movie_id (FK)*, *user_id (FK)*, *text*, *created_at*. |
-|LDR-03| `Movie.title` **shall be unique** and indexed. |
-|LDR-04| One user **may write** max 1 review per movie (`unique_together`). |
-|LDR-05| Images **shall not exceed** 2 MB; larger uploads are rejected. |
+| US-01 | The web app shall be consistent in all its visual structure, using the same style and color palette. |
+| US-02 | The web app shall load quickly in any device connected to a stable internet connection. |
+| US-03 | The web app should provide clear feedback when actions are taken like add or delete a habit to confirm that the action was successful. |
+| US-04 | The web app should control errors giving clear and useful error messages. |
+| US-05 | The web app should create a habit within 2 seconds under normal load conditions. |
+
+
+---
+
+### 3.3 Logical Database Requirements (LDR)
+
+| ID     | Requirement |
+|--------|-------------|
+| LDR-01 | A **Movie** has **id**, **title** (max_length=100), **description** (max_length=250), **image_path** (upload_to='movie/images/'), **url** (optional). |
+| LDR-02 | A **Review** stores **id**, **movie_id (FK → Movie)**, **text** (max_length=100), **created_at** (auto_now_add=True), **watch_again** (boolean). **Do not include user_id for now.** |
+| LDR-03 | `Movie.title` **shall be unique** and indexed. |
+| LDR-04 | One user **may write** max 1 review per movie (`unique_together` on *(user_id, movie_id)*). **Deferred until user_id is added.** |
+| LDR-05 | Images **shall not exceed** 2 MB; larger uploads are rejected at upload/validation time. |
+
+> Nota de estilo (opcional): en Django se recomienda `snake_case` → `created_at`, `watch_again`. Si ya existen campos `date` o `watchAgain`, renómbralos cuando sea conveniente.
 
 ### 3.4  Design Constraints (DC)  
 
@@ -140,10 +149,8 @@ and share opinions.
 ---
 
 ## 1:15-2:15 – Proposed Solution / Value Proposal
-**José:** *MovieReviews is built on Django 5 and Bootstrap 5 – under 600 lines of code, so it’s fast to audit and extend.*  
-**Paola:** *Users can list every movie, open a detail page, and post a one-paragraph review – no clutter, no spoilers.*  
-**José:** *Future releases plug in OpenAI to suggest films you’ll probably love, based on your own tastes.*  
-**Paola:** *Our value: clear opinions, instant load times, and a roadmap that scales without bloat.*
+**José:** *MovieReviews is a service for movie enthusiasts who need to discover and read reviews conveniently. It is called MovieReviews*  
+**Paola:** *And is a web app that allows users to search for and access movie reviews. Unlike other movie search plaftforms, our service offers an intutitive and comprehensive interface that makes it easy to find detailed information and critic reviews.* 
 
 ---
 
@@ -172,7 +179,6 @@ and share opinions.
 **Paola:** *We’re now coding Sprint 1 and inviting early testers.*  
 **José:** *Check the repo, star it, and tell us which feature you want next.*  
 **Both:** *Thanks for watching – and happy movie hunting with **MovieReviews**!*  
-
 
 ---
 
