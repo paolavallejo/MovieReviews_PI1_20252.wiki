@@ -1,3 +1,8 @@
+<!-- Click each summary to expand/collapse a full deliverable. -->
+
+<details>
+  <summary><strong>Deliverable 1 – Movie Reviews (Project Definition)</strong></summary>
+
 # Deliverable 1 – Movie Reviews (Project Definition)
 
 ## 1  Introduction  
@@ -182,3 +187,186 @@ and share opinions.
 
 ---
 
+</details>
+
+<details>
+  <summary><strong>Deliverable 2: Solution Design + Functionality Preview</strong></summary>
+
+# Deliverable 2: Solution Design + Functionality Preview
+
+> **Repository:** https://github.com/paolavallejo/MovieReviews_PI1_20252  
+> **Wiki:** https://github.com/paolavallejo/MovieReviews_PI1_20252/wiki
+
+---
+
+## 1. Architecture & Data
+
+### 1.1 Deployment Diagram
+**(Insert UML Deployment Diagram here – draw.io/Lucidchart/GenMyModel)**
+
+**Nodes & Technologies**
+- **Client (Browser)**: Chrome/Firefox/Edge  
+- **Web Server / Reverse Proxy**: Nginx 1.24  
+- **App Server**: Gunicorn 21 running **Django 5.2** on **Python 3.12**  
+- **Django Project**: `moviereviews` (templates, static via WhiteNoise)  
+- **Database**: PostgreSQL 16 (dev: SQLite 3)  
+- **OS**: Ubuntu Server 22.04 LTS  
+- **CI (optional)**: GitHub Actions (lint/tests)  
+- **Storage**: Local media volume (S3-ready)
+
+**Key Connections**
+- Client → Nginx (HTTPS)  
+- Nginx → Gunicorn/Django (unix socket)  
+- Django → PostgreSQL (TCP 5432)
+
+---
+
+### 1.2 Component Diagram
+**(Insert UML Component Diagram here – draw.io/Lucidchart/GenMyModel)**
+
+**Modules (brief)**
+- **UI (Templates + Static)**: Base layout, partials, forms.  
+- **Movie App (`movie/`)**: Models (`Movie`, `Review`, `Favorite`), views, URLs.  
+- **Auth & Profiles**: Django `auth` for login/signup; simple profile page.  
+- **Search**: Title search (`icontains`) + live JS filter.  
+- **Admin**: Manage movies and reviews.  
+- **API (future)**: DRF endpoints.  
+- **Services**: Pagination, date ordering.
+
+---
+
+### 1.3 Data Model
+**(Insert Relational Data Model here – ER/UML)**
+
+**Tables (main fields)**
+- **User** *(Django auth)*: `id`, `username`, `email`, `password`, `date_joined`  
+- **Movie**: `id`, `title`, `slug`, `year`, `poster`, `synopsis`, `created_at`  
+- **Review**: `id`, `movie_id*`, `user_id*`, `rating (1–5)`, `comment`, `created_at`  
+- **Favorite**: `id`, `user_id*`, `movie_id*`, `created_at`  
+- **News** *(optional)*: `id`, `title`, `body`, `published_at`
+
+**Rules**
+- **Review** belongs to one **Movie** and one **User**.  
+- **Favorite** unique by `(user_id, movie_id)`.  
+- Cascade delete from **Movie** to **Review/Favorite**.
+
+---
+
+## 2. Mockups
+**(Insert wireframes/mockups for each view)**
+
+**Views**
+- **Home / Catalog** – Movie grid; top search bar; cards show poster/title/year. *(Wireframe here)*  
+- **Movie Detail** – Poster, synopsis, average rating; reviews newest-first; add-review form. *(Wireframe here)*  
+- **Login / Sign Up** – Simple forms; clear error messages. *(Wireframe here)*  
+- **Create/Edit Review** – Star selector (1–5), textarea; submit/cancel. *(Wireframe here)*  
+- **Favorites** – User’s saved movies; remove toggle. *(Wireframe here)*  
+- **News** – Updates listed newest-to-oldest. *(Wireframe here)*  
+- **Profile** – Basic info; user’s reviews. *(Wireframe here)*
+
+---
+
+## 3. Repository
+
+**Links**
+- **Repo:** https://github.com/paolavallejo/ MovieReviews_PI1_20252  
+- **Wiki:** https://github.com/paolavallejo/MovieReviews_PI1_20252/wiki  
+- **PRs:** https://github.com/paolavallejo/MovieReviews_PI1_20252/pulls  
+- **Issues:** https://github.com/paolavallejo/MovieReviews_PI1_20252/issues  
+- **Actions:** https://github.com/paolavallejo/MovieReviews_PI1_20252/actions
+
+**Branching & PRs**
+- Default branch: `main`  
+- Work branches: `feature/<short-name>`  
+- Pull Requests: required; at least 1 peer review; no direct pushes to `main`
+
+**Commit Convention**
+- Prefixes: `feat:`, `fix:`, `docs:`, `chore:`  
+- Short, clear, imperative (e.g., `feat: add review form`)
+
+**Quick Repo Map**
+- `moviereviews/` (Django project)  
+- `movie/` (app: models, views, urls)  
+- `templates/`, `static/`, `media/`  
+- `requirements.txt`, `manage.py`, `.env.example`, `README.md`
+
+---
+
+## 4. Video
+
+**Add the public link (YouTube/Vimeo) here. Length: 4–5 minutes.**
+
+### MovieReviews – 4–5 Minute Video Script
+
+**0:00–0:15 – Opening & Name**  
+**Paola:** *Welcome to **MovieReviews***—*fast movie discovery with trustworthy, short reviews.*
+
+**0:15–0:45 – Problem & Opportunity**  
+**José:** *People jump across noisy sites with spoilers and ads. We keep it clean, quick, and reliable.*
+
+**0:45–1:00 – Team**  
+**Paola:** *Paola Vallejo – Product & UX.*  
+**José:** *José Duque – Backend & DevOps.*
+
+**1:00–2:20 – Solution & Design (Deliverable 2 focus)**  
+**José:** *Architecture: Nginx → Gunicorn → Django → PostgreSQL. Static via WhiteNoise.*  
+**Paola:** *Components: UI templates, Movie module, Reviews, Auth, and future API. Search is instant; reviews sort newest first.*  
+**José:** *Data model: `Movie`, `Review`, `Favorite`, and `User`. Constraints prevent duplicate favorites.*
+
+**2:20–3:30 – Requirements Implemented in this Iteration**  
+**Paola (Must):** *Login/Logout; Movie catalog; Search by title; Detail with latest reviews.*  
+**José (Should/Could):** *Create review; Edit/Delete own review; Favorites; News list.*
+
+**3:30–4:30 – Evidence Walkthrough (on screen)**  
+**José:** *Demo: search ‘Interstellar’ → detail → add review → appears instantly.*  
+**Paola:** *Toggle favorite; open Favorites page. Show News sorted by date. Show Admin managing content.*
+
+**4:30–5:00 – Closing**  
+**Paola:** *Sprint 2 completed. We’re iterating with feedback.*  
+**José:** *Star the repo and tell us the next feature you want.*
+
+---
+
+## 5. Project Management
+
+### 5.1 Weekly Meetings (Stand-ups)
+- **Week 1 (Aug 11–17)**  
+  - *Did:* Base project, models, initial templates.  
+  - *Doing:* Search + detail page.  
+  - *Blocks:* Sample data volume (fixed with small fixtures).
+- **Week 2 (Aug 18–24)**  
+  - *Did:* Reviews CRUD, auth flows, favorites.  
+  - *Doing:* News list, UI polish.  
+  - *Blocks:* None.
+- **Week 3 (Aug 25–31)**  
+  - *Did:* Admin setup, validations, smoke tests.  
+  - *Doing:* Video, wiki, mockups.  
+  - *Blocks:* Timeboxing for mockups.
+
+### 5.2 Sprint Retrospective (D2)
+- **Continue:** Short PRs, clear commit messages, pair reviews.  
+- **Start:** Small UI tests and lint in CI.  
+- **Stop:** Pushing directly to `main`.
+
+### 5.3 Class Deliverables
+- Linked in Wiki: Activities, Deliverables, Weeklies, Retrospectives. *(Add links on publish)*
+
+### 5.4 Requirements – Status & Owners (Sprint 2)
+- **Must**  
+  - Login/Logout – **Done** (José)  
+  - Catalog visible – **Done** (Paola)  
+  - Search by name – **Done** (José)  
+  - Detail with newest reviews – **Done** (Paola)
+- **Should/Could**  
+  - Create/Edit/Delete own review – **Done** (José)  
+  - Favorites – **Done** (Paola)  
+  - News list – **Done** (Paola)  
+  - Profile edit (future) – **Planned** (Next Sprint)  
+  - Semantic search (future) – **Planned** (Next Sprint)  
+  - Admin dashboard – **Done** (José)
+
+---
+
+*Universidad EAFIT*
+
+</details>
