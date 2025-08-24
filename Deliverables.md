@@ -240,7 +240,7 @@ and share opinions.
 
 **Tables (main fields)**
 - **User** *(Django auth)*: `id`, `username`, `email`, `password`, `date_joined`  
-- **Movie**: `id`, `title`, `slug`, `year`, `poster`, `synopsis`, `created_at`  
+- **Movie**: `id`, `title`, `description`, `image`, `url`,  
 - **Review**: `id`, `movie_id*`, `user_id*`, `rating (1–5)`, `comment`, `created_at`  
 - **Favorite**: `id`, `user_id*`, `movie_id*`, `created_at`  
 - **News** *(optional)*: `id`, `title`, `body`, `published_at`
