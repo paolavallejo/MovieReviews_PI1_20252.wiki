@@ -256,12 +256,9 @@ and share opinions.
 **(Insert wireframes/mockups for each view)**
 
 **Views**
-- **Home / Catalog** – Movie grid; top search bar; cards show poster/title/year. *(Wireframe here)*  
+- **Home / Catalog** – Movie grid; top search bar; cards show poster/title/year. *(Wireframe here)* 
+- **About** – The contact information about the development team.
 - **Movie Detail** – Poster, synopsis, average rating; reviews newest-first; add-review form. *(Wireframe here)*  
-- **Login / Sign Up** – Simple forms; clear error messages. *(Wireframe here)*  
-- **Create/Edit Review** – Star selector (1–5), textarea; submit/cancel. *(Wireframe here)*  
-- **Favorites** – User’s saved movies; remove toggle. *(Wireframe here)*  
-- **News** – Updates listed newest-to-oldest. *(Wireframe here)*  
 - **Profile** – Basic info; user’s reviews. *(Wireframe here)*
 
 ---
