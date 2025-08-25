@@ -1,57 +1,65 @@
-# Retrospectives
+# Retrospective — Deliverable 1 (D1)
+  
+**Focus:** Planning and documentation for Movie Reviews
 
-> Captures what went well, what needs improvement, and next steps after each deliverable or sprint. This retro focuses on **planning and documentation** for **Deliverable 1**.
+---
+
+## Scope & Links
+- Product definition and early requirements.  
+- 4-minute video draft and team roles.  
+- Priority tags (Must / Should / Could / Won’t) on items.
+
+**Related pages**  
+- [Deliverables](https://github.com/paolavallejo/MovieReviews_PI1_20252/wiki/Deliverables)  
+- [Activities](https://github.com/paolavallejo/MovieReviews_PI1_20252/wiki/Activities)  
+- [Weeklies](https://github.com/paolavallejo/MovieReviews_PI1_20252/wiki/Weeklies)
 
 ---
 
-## Retro D1 — Project Definition  
-**Date:** 18/08/2025  
-**Scope:** Product definition, initial requirements (FR/US/LDR/DC), and video script.  
-**Related pages:**  
-- [Deliverable 1 – Project Definition](https://github.com/paolavallejo/MovieReviews_PI1_20252/wiki/Deliverables)  
-- [Activities (team, MoSCoW, spec)](https://github.com/paolavallejo/MovieReviews_PI1_20252/wiki/Activities)  
-- [Weeklies (weekly evidence)](https://github.com/paolavallejo/MovieReviews_PI1_20252/wiki/Weeklies)
-
-### 1) Quick Evidence  
-- Scope and features posted in the wiki.  
-- FR/US/LDR/DC with MoSCoW tags and drafts.  
-- Video script (4 min) and team roles defined.
-
-### 2) What Went Well  
-- Lean scope (Django 5 + Bootstrap 5; focus on reviews & search).  
-- MoSCoW priorities published.  
-- Video deliverable ready for early demo.
-
-### 3) Areas to Improve   
-- **Standards & DoD**  
-  - Add acceptance criteria per item.  
-  - Define team-wide Definition of Done (DoD) visible in wiki 
-- **Naming & style**  
-  - Use `snake_case` (e.g., `created_at`, `watch_again`) and consistent labels (FR/US/LDR/DC).  
-- **Traceability**  
-  - Link each FR/US to its Issue/PR and wiki section.  
-
-### 4) Actions (Start / Stop / Continue)  
-**Start**  
-- Create acceptance criteria per item + checklist (e.g., tests, CSRF, docs). *All. Due:* 22/08 
-- Define branching strategy (e.g., GitHub Flow) & commit rules (Conventional Commits). *José. Due:* 20/08
-- Make traceability matrix (FR/US ↔ Issue/PR ↔ View/Model/Test). *Paola. Due:* 22/08.
-
-**Stop**  
-- Including out-of-domain items (e.g., FR19) in active backlog. *PO. Due:* Immediate.
-
-**Continue**  
-- Keeping documentation light, clear, and evolving (Deliverables, Activities, Weeklies). *All. Ongoing.*
-
-### 5) Communication & Best Practices  
-- **Async daily standups**: post in a “Standup” Issue—Yesterday / Today / Blockers.  
-- **Small PRs** (<300 LOC), include DoD checklist, request reviewers.  
-- **Naming conventions:**  
-  - Branches: `feature/...`, `fix/...`, `docs/...` (GitHub Flow).  
-  - Commits: Conventional Commits (e.g., `feat(review): ...`, `fix(auth): ...`)
-
-### 6) Documentation Standards  
-- **Requirement templates**: include description, priority, acceptance criteria, risks, links.  
-- **Definition of Done page**: checklist visible for each delivery
+## Highlights (quick wins)
+- Clear, small scope to move fast.  
+- Early drafts shared for feedback.  
+- Team roles and channels defined.
 
 ---
+
+## Continue (good practices)
+- Weekly meeting + short daily check-in (Yesterday / Today / Blockers) in one place.  
+- Keep scope lean and use simple priority tags.  
+- Make small, focused changes and ask a teammate to review.  
+- Link each change to its requirement.  
+- Keep open, respectful communication with stakeholders.
+
+---
+
+## Start (improvements)
+- One tracker in the wiki: requirement → owner → due date → status.  
+- For every requirement, write a simple ‘done’ checklist (what the user will see working).  
+- Add a mapping table: requirement ↔ task ↔ wiki page ↔ screen.  
+- Block a weekly hour to put changes together as a team.  
+- Share early drafts and confirm expectations before building.  
+- Announce risks early (delays, doubts, dependencies).  
+- Short Friday demo (2–3 minutes) to show progress.
+
+---
+
+## Stop (bottlenecks)
+- Starting work without a clear requirement or ‘done’ checklist.  
+- Ignoring dependencies or delaying items others need.  
+- Skipping due dates or status updates.  
+- Leaving tasks for the last minute or sending huge changes at once.  
+- Adding out-of-scope ideas to the active week.
+
+---
+
+## Next Week Plan (owners & dates)
+- Add ‘done’ checklist to all current requirements. *All — due Aug 22.*  
+- Fill the tracker (requirement, owner, due date, status). *Paola — due Aug 22.*  
+- Set the weekly integration hour and invite the team. *José — due Aug 20.*  
+- Prepare the short Friday demo script. *Team — due Aug 22.*
+
+---
+
+## Notes
+- Use clear names and short messages when saving work.  
+- Keep documents short, readable, and updated (Deliverables, Activities, Weeklies).  
