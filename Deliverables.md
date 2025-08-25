@@ -84,8 +84,9 @@ and share opinions.
 | FR15 | THE Movie Reviews application SHALL PROVIDE THE user WITH THE ABILITY TO login to the application | Must | |
 | FR16 | THE Movie Reviews application SHALL PROVIDE THE user WITH THE ABILITY TO logout from the application | Must | |
 | FR17 | THE Movie Reviews application SHALL PROVIDE THE user WITH THE ABILITY TO search movies by name | Must | <ul><li>- [x] S1</li></ul> |
-| FR18 | THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO search movies by semantic similarity | Should | |
+| FR18 | THE Movie Reviews application SHOULD generate statistical graphs about movies | Should | <ul><li>- [ ] S2</li></ul> |
 | FR19 | THE Movie Reviews app COULD be able to read a valid credit card from a branch's dataphone | Could | |
+| FR20 | THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO search movies by semantic similarity | Should | |
 
 ### 3.2 Usability requirements
 
