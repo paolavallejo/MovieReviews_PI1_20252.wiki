@@ -24,3 +24,21 @@
 |--------|----------------------------|-----------------------|-----------------------|
 | **Paola** | • Advanced Deliverable 1 draft<br>• Implemented core requirement features | GitHub authentication hiccups<br>Database connection errors | **Task 1:** Register Sprint 1 requirements in Backlog (title, detailed description with requirement template, responsible)<br>**Task 2:** Apply workshop concepts to kick-off development<br>**Task 3:** Progress Deliverable 1 template |
 | **José**  | • Continued requirement-driven development<br>• Built initial user stories | Workflow errors in CI/CD<br>Model validation issues | **Task 1:** Register Sprint 1 requirements in Backlog<br>**Task 2:** Apply workshop concepts to start coding<br>**Task 3:** Advance Deliverable 1 template and prep review |
+
+---
+
+# Weekly 4 – 13 Aug 2025
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|----------------------------|-----------------------|-----------------------|
+| **Paola** | • Completed missing code pieces and merged into `main`<br>• Finished Deliverable 1 fixes based on teacher feedback | Merge conflicts during integration<br>Team coordination felt a bit disorganized | • Define Sprint 2 scope and simple goals<br>• List candidate requirements and owners<br>• Draft a short schedule for Sprint 2 |
+| **José**  | • Helped finalize modules and assisted with merge<br>• Reviewed Deliverable 1 and applied final edits | Conflicting files from parallel changes<br>Unclear handoffs between teammates | • Create Sprint 2 board with statuses<br>• Prepare requirement templates (title, description, acceptance notes)<br>• Propose owners/dates for each item |
+
+---
+
+# Weekly 5 – 20 Aug 2025
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|----------------------------|-----------------------|-----------------------|
+| **Paola** | • Took part in Sprint 1 review and closure<br>• Delivered the initial project pitch<br>• Presented personal Sprint 1 requirements<br>• Joined the retrospective with improvement ideas for Sprint 2 | Team communication gaps discussed in the retro | • Start Sprint 2 planning session<br>• Organize Sprint 2 requirements using the template and add to backlog<br>• Assign items and confirm due dates |
+| **José**  | • Participated in Sprint 1 review<br>• Supported the pitch and summarized key outcomes<br>• Presented my Sprint 1 requirements<br>• Shared feedback and proposals in the retrospective | Connectivity issues during the retro (traveling)<br>Commitment/communication issues highlighted for follow-up | • Finalize Sprint 2 backlog ordering<br>• Ensure each requirement has owner and acceptance checklist<br>• Send a recap to align the team on responsibilities |
