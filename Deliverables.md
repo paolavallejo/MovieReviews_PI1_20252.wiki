@@ -76,7 +76,7 @@ and share opinions.
 | FR7  | THE system SHOULD display the most recent news first on the news page | Should |
 | FR8  | THE web application COULD PROVIDE THE users WITH THE ABILITY TO edit their profile information | Could |
 | FR9  | THE Movie Reviews application SHALL update movie reviews in the database | Must |
-| <font color="red"> FR10 </font> | THE Movie Reviews application SHALL display all movies | Must |
+| <span style="padding:10px;background-color:#f0f0f0"> FR10 </span> | THE Movie Reviews application SHALL display all movies | Must |
 | FR11 | THE Movie Reviews application shall display a basic signup page | Must |
 | FR12 | IF the user is logged in, THEN THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO delete a movie review | Should |
 | FR13 | IF the user is logged in, THEN THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO update a movie review | Should |
