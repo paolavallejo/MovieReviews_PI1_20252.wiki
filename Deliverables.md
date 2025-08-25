@@ -67,7 +67,7 @@ and share opinions.
 
 | ID   | Requirement (exact wording) | Priority | Srpint |
 |------|----------------------------|----------|----------|
-| FR1  | IF the user enters incorrect credentials during login THEN THE system SHALL display an authentication error message | Must | |
+| FR1  | IF the user enters incorrect credentials during login THEN THE system SHALL display an authentication error message | Must | <ul><li>- [x] item1</li></ul>|
 | FR2  | WHILE a user is on the movie details page THE system SHALL display the most recent reviews for that movie | Must | |
 | FR3  | IN CASE the "Watch Again" action IS INCLUDED THE Movie Reviews application SHALL PROVIDE the user WITH THE ABILITY TO mark a movie as a favorite indicating their appreciation for the movie | Must | |
 | FR4  | AFTER a user submits a new review THE system SHALL update the movie's review list with the new entry | Must | |
