@@ -66,7 +66,7 @@ and share opinions.
 ### 3.1 Functional Requirements (FR)  
 
 | ID   | Requirement (exact wording) | Priority | Sprint |
-|------|----------------------------|----------|------------|
+|------|----------------------------|----------|--------------|
 | FR1  | IF the user enters incorrect credentials during login THEN THE system SHALL display an authentication error message | Must | |
 | FR2  | WHILE a user is on the movie details page THE system SHALL display the most recent reviews for that movie | Must | |
 | FR3  | IN CASE the "Watch Again" action IS INCLUDED THE Movie Reviews application SHALL PROVIDE the user WITH THE ABILITY TO mark a movie as a favorite indicating their appreciation for the movie | Must | |
