@@ -73,7 +73,7 @@ and share opinions.
 | FR4  | AFTER a user submits a new review THE system SHALL update the movie's review list with the new entry | Must | |
 | FR5  | THE Movie Reviews application COULD display information about its developers | Could | |
 | FR6  | THE web application SHALL support user authentication including sign-up functionality | Must | |
-| FR7  | THE system SHOULD display the most recent news first on the news page | Should | |
+| FR7  | THE system SHOULD display the most recent news first on the news page | Should |<ul><li>- [ ] S2</li></ul> |
 | FR8  | THE web application COULD PROVIDE THE users WITH THE ABILITY TO edit their profile information | Could | |
 | FR9  | THE Movie Reviews application SHALL update movie reviews in the database | Must | |
 | FR10 | THE Movie Reviews application SHALL display all movies | Must | <ul><li>- [x] S1</li></ul> |
