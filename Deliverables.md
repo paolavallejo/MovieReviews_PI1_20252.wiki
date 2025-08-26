@@ -85,7 +85,7 @@ and share opinions.
 | FR16 | THE Movie Reviews application SHALL PROVIDE THE user WITH THE ABILITY TO logout from the application | Must | |
 | FR17 | THE Movie Reviews application SHALL PROVIDE THE user WITH THE ABILITY TO search movies by name | Must | <ul><li>- [x] S1</li></ul> |
 | FR18 | THE Movie Reviews application SHOULD generate statistical graphs about movies | Should | <ul><li>- [ ] S2</li></ul> |
-| FR19 | THE Movie Reviews app COULD be able to read a valid credit card from a branch's dataphone | Could | |
+| FR19 | THE Movie Reviews app COULD be able to read a valid credit card from a branch's dataphone | Won't | |
 | FR20 | THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO search movies by semantic similarity | Should | |
 
 ### 3.2 Usability requirements
@@ -193,6 +193,7 @@ and share opinions.
 <details>
   <summary><strong>Deliverable 2: Solution Design + Functionality Preview</strong></summary>
 
+
 # Deliverable 2: Solution Design + Functionality Preview
 
 > **Repository:** https://github.com/paolavallejo/MovieReviews_PI1_20252  
@@ -203,58 +204,28 @@ and share opinions.
 ## 1. Architecture & Data
 
 ### 1.1 Deployment Diagram
-**(Insert UML Deployment Diagram here – draw.io/Lucidchart/GenMyModel)**
+<img alt="image" src="https://github.com/user-attachments/assets/e6de3ad4-ff37-4f80-9b85-12bff22911f7" style="max-width:100%; width:85%; height:auto;" />
 
-**Nodes & Technologies**
-- **Client (Browser)**: Chrome/Firefox/Edge  
-- **Web Server / Reverse Proxy**: Nginx 1.24  
-- **App Server**: Gunicorn 21 running **Django 5.2** on **Python 3.12**  
-- **Django Project**: `moviereviews` (templates, static via WhiteNoise)  
-- **Database**: PostgreSQL 16 (dev: SQLite 3)  
-- **OS**: Ubuntu Server 22.04 LTS  
-- **CI (optional)**: GitHub Actions (lint/tests)  
-- **Storage**: Local media volume (S3-ready)
 
 **Key Connections**
 - Client → Nginx (HTTPS)  
 - Nginx → Gunicorn/Django (unix socket)  
-- Django → PostgreSQL (TCP 5432)
+- Django → SQLite (TCP 5432)
 
 ---
 
 ### 1.2 Component Diagram
-**(Insert UML Component Diagram here – draw.io/Lucidchart/GenMyModel)**
-
-**Modules (brief)**
-- **UI (Templates + Static)**: Base layout, partials, forms.  
-- **Movie App (`movie/`)**: Models (`Movie`, `Review`, `Favorite`), views, URLs.  
-- **Auth & Profiles**: Django `auth` for login/signup; simple profile page.  
-- **Search**: Title search (`icontains`) + live JS filter.  
-- **Admin**: Manage movies and reviews.  
-- **API (future)**: DRF endpoints.  
-- **Services**: Pagination, date ordering.
+<img alt="image" src="https://github.com/user-attachments/assets/57af3c7a-e0a6-4dbb-a54c-3527c060c5af" style="max-width:100%; width:85%; height:auto;" />
 
 ---
 
 ### 1.3 Data Model
-**(Insert Relational Data Model here – ER/UML)**
-
-**Tables (main fields)**
-- **User** *(Django auth)*: `id`, `username`, `email`, `password`, `date_joined`  
-- **Movie**: `id`, `title`, `description`, `image`, `url`,  
-- **Review**: `id`, `movie_id*`, `user_id*`, `rating (1–5)`, `comment`, `created_at`  
-- **Favorite**: `id`, `user_id*`, `movie_id*`, `created_at`  
-- **News** *(optional)*: `id`, `title`, `body`, `published_at`
-
-**Rules**
-- **Review** belongs to one **Movie** and one **User**.  
-- **Favorite** unique by `(user_id, movie_id)`.  
-- Cascade delete from **Movie** to **Review/Favorite**.
+<img alt="image" src="https://github.com/user-attachments/assets/fe123606-19a2-4e25-99fc-d6204fbc58ec" style="max-width:100%; width:85%; height:auto;" />
 
 ---
 
 ## 2. Mockups
-**(Insert wireframes/mockups for each view)**
+(Not yet)
 
 **Views**
 - **Home / Catalog** – Movie grid; top search bar; cards show poster/title/year. *(Wireframe here)* 
@@ -292,8 +263,6 @@ and share opinions.
 
 ## 4. Video
 
-**Add the public link (YouTube/Vimeo) here. Length: 4–5 minutes.**
-
 ### MovieReviews – 4–5 Minute Video Script
 
 **0:00–0:15 – Opening & Name**  
@@ -309,15 +278,15 @@ and share opinions.
 **1:00–2:20 – Solution & Design (Deliverable 2 focus)**  
 **José:** *Architecture: Nginx → Gunicorn → Django → PostgreSQL. Static via WhiteNoise.*  
 **Paola:** *Components: UI templates, Movie module, Reviews, Auth, and future API. Search is instant; reviews sort newest first.*  
-**José:** *Data model: `Movie`, `Review`, `Favorite`, and `User`. Constraints prevent duplicate favorites.*
+**José:** *Data model: `Movie`, `Review` and `User`. *
 
 **2:20–3:30 – Requirements Implemented in this Iteration**  
 **Paola (Must):** *Login/Logout; Movie catalog; Search by title; Detail with latest reviews.*  
-**José (Should/Could):** *Create review; Edit/Delete own review; Favorites; News list.*
+**José (Should/Could):** *Create review; Edit/Delete own review; News list.*
 
 **3:30–4:30 – Evidence Walkthrough (on screen)**  
 **José:** *Demo: search ‘Interstellar’ → detail → add review → appears instantly.*  
-**Paola:** *Toggle favorite; open Favorites page. Show News sorted by date. Show Admin managing content.*
+**Paola:** Show News sorted by date. Show Admin managing content.*
 
 **4:30–5:00 – Closing**  
 **Paola:** *Sprint 2 completed. We’re iterating with feedback.*  
@@ -328,18 +297,27 @@ and share opinions.
 ## 5. Project Management
 
 ### 5.1 Weekly Meetings (Stand-ups)
+
 - **Week 1 (Aug 11–17)**  
-  - *Did:* Base project, models, initial templates.  
+  - *Did:* Base project setup, models, initial templates.  
   - *Doing:* Search + detail page.  
   - *Blocks:* Sample data volume (fixed with small fixtures).
+
 - **Week 2 (Aug 18–24)**  
-  - *Did:* Reviews CRUD, auth flows, favorites.  
+  - *Did:* Reviews CRUD, auth flows.  
   - *Doing:* News list, UI polish.  
   - *Blocks:* None.
+
 - **Week 3 (Aug 25–31)**  
   - *Did:* Admin setup, validations, smoke tests.  
   - *Doing:* Video, wiki, mockups.  
   - *Blocks:* Timeboxing for mockups.
+
+- **Week 5 (Aug 20)**  
+  - *Did:* Sprint 1 review and closure, initial pitch delivered, requirements for Sprint 1 presented, retrospective completed.  
+  - *Doing:* Organize and plan Sprint 2 backlog with owners and due dates.  
+  - *Blocks:* Connectivity issues during retrospective, team communication gaps identified.
+
 
 ### 5.2 Sprint Retrospective (D2)
 - **Continue:** Short PRs, clear commit messages, pair reviews.  
@@ -357,7 +335,7 @@ and share opinions.
   - Detail with newest reviews – **Done** (Paola)
 - **Should/Could**  
   - Create/Edit/Delete own review – **Done** (José)  
-  - Favorites – **Done** (Paola)  
+
   - News list – **Done** (Paola)  
   - Profile edit (future) – **Planned** (Next Sprint)  
   - Semantic search (future) – **Planned** (Next Sprint)  
