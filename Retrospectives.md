@@ -29,11 +29,3 @@
 - Leaving tasks for the last minute or sending huge changes at once.  
 - Adding out-of-scope ideas to the active week.
 
----
-
-## Next Week Plan (owners & dates)
-- Add ‘done’ checklist to all current requirements. *All — due Aug 22.*  
-- Fill the tracker (requirement, owner, due date, status). *Paola — due Aug 22.*  
-- Set the weekly integration hour and invite the team. *José — due Aug 20.*  
-- Prepare the short Friday demo script. *Team — due Aug 22.*
-
