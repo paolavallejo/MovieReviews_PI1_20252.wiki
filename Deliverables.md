@@ -206,12 +206,6 @@ and share opinions.
 ### 1.1 Deployment Diagram
 <img alt="image" src="https://github.com/user-attachments/assets/e6de3ad4-ff37-4f80-9b85-12bff22911f7" style="max-width:100%; width:85%; height:auto;" />
 
-
-**Key Connections**
-- Client → Nginx (HTTPS)  
-- Nginx → Gunicorn/Django (unix socket)  
-- Django → SQLite (TCP 5432)
-
 ---
 
 ### 1.2 Component Diagram
