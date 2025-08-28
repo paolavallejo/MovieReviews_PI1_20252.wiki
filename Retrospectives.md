@@ -1,26 +1,5 @@
 # Retrospective — Deliverable 1 (D1)
   
-**Focus:** Planning and documentation for Movie Reviews
-
----
-
-## Scope & Links
-- Product definition and early requirements.  
-- 4-minute video draft and team roles.  
-- Priority tags (Must / Should / Could / Won’t) on items.
-
-**Related pages**  
-- [Deliverables](https://github.com/paolavallejo/MovieReviews_PI1_20252/wiki/Deliverables)  
-- [Activities](https://github.com/paolavallejo/MovieReviews_PI1_20252/wiki/Activities)  
-- [Weeklies](https://github.com/paolavallejo/MovieReviews_PI1_20252/wiki/Weeklies)
-
----
-
-## Highlights (quick wins)
-- Clear, small scope to move fast.  
-- Early drafts shared for feedback.  
-- Team roles and channels defined.
-
 ---
 
 ## Continue (good practices)
@@ -58,8 +37,3 @@
 - Set the weekly integration hour and invite the team. *José — due Aug 20.*  
 - Prepare the short Friday demo script. *Team — due Aug 22.*
 
----
-
-## Notes
-- Use clear names and short messages when saving work.  
-- Keep documents short, readable, and updated (Deliverables, Activities, Weeklies).  
