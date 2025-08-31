@@ -208,13 +208,18 @@ and share opinions.
 
 ---
 
-### 1.2 Component Diagram
+### 1.2 Component Diagram  
 <img alt="image" src="https://github.com/user-attachments/assets/57af3c7a-e0a6-4dbb-a54c-3527c060c5af" style="max-width:100%; width:85%; height:auto;" />
+
+In **news**, items are displayed in order from the most recent to the oldest.  
+In **movies**, all movies are listed, movies can be searched by title, the *About* section is shown, and graphs of movie distribution by year and genre are available. Users can also subscribe via email.  
+In **movies**, reviews and recommendations will also be managed.  
+In **accounts**, authentication will be managed.  
 
 ---
 
 ### 1.3 Data Model
-<img alt="image" src="https://github.com/user-attachments/assets/fe123606-19a2-4e25-99fc-d6204fbc58ec" style="max-width:100%; width:85%; height:auto;" />
+<img width="1086" height="375" alt="image" src="https://github.com/user-attachments/assets/a710d24c-4604-4cf9-af24-853198cfd5d1" />
 
 ---
 
