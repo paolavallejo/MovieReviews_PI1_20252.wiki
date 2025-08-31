@@ -206,10 +206,18 @@ and share opinions.
 ### 1.1 Deployment Diagram
 <img alt="image" src="https://github.com/user-attachments/assets/e6de3ad4-ff37-4f80-9b85-12bff22911f7" style="max-width:100%; width:85%; height:auto;" />
 
+**Brief description.** Users on PC/mobile access the app via HTTP. The Django project runs on a Linux VM (GCP). OS tools: **Python**, **pip**, **git**. Project deps from `requirements.txt`: **Django**, **Pillow**, **matplotlib**, **Gemini**. Apps: **movie**, **news**, **accounts**. DB: **SQLite3**. External over HTTP: **Bootstrap** (UI) and **Gemini** (AI).
+
 ---
 
 ### 1.2 Component Diagram  
 <img alt="image" src="https://github.com/user-attachments/assets/57af3c7a-e0a6-4dbb-a54c-3527c060c5af" style="max-width:100%; width:85%; height:auto;" />
+
+**Brief description.** Three Django apps expose their main endpoints:  
+- **news**: list news (most-recent first).  
+- **movie**: home, about, search by title, statistics (year/genre charts), detail + AI recommendation, newsletter signup, and review CRUD (create/update/delete).  
+- **accounts**: signup, login, logout.  
+Red RF tags show which view satisfies each functional requirement.
 
 In **news**, items are displayed in order from the most recent to the oldest.  
 In **movies**, all movies are listed, movies can be searched by title, the *About* section is shown, and graphs of movie distribution by year and genre are available. Users can also subscribe via email.  
@@ -221,16 +229,28 @@ In **accounts**, authentication will be managed.
 ### 1.3 Data Model
 <img width="1086" height="375" alt="image" src="https://github.com/user-attachments/assets/a710d24c-4604-4cf9-af24-853198cfd5d1" />
 
+**Brief description.** ER model with three entities:  
+- **Movie**: `id, title, description, image, url, genre, year`.  
+- **Review**: `id, text, date, watchAgain`, FK **user**, FK **movie**.  
+- **User**: `id, username, password`.  
+Relations: **Movie 1..N Review**, **User 1..N Review** (stored in SQLite3).
+
 ---
 
+
 ## 2. Mockups
-(Not yet)
+<img width="1480" height="779" alt="image" src="https://github.com/user-attachments/assets/042d986c-eaf6-4812-aa03-7a25b446f68f" />
+<img width="1473" height="713" alt="image" src="https://github.com/user-attachments/assets/b2651ce0-6695-481b-aefd-7e2aad7440f8" />
+<img width="1462" height="790" alt="image" src="https://github.com/user-attachments/assets/0627e1a7-3724-4365-89a2-73e779c3f303" />
+<img width="1402" height="740" alt="image" src="https://github.com/user-attachments/assets/e4e68a64-e887-442e-98e7-8225c3732ca6" />
+
+
 
 **Views**
-- **Home / Catalog** – Movie grid; top search bar; cards show poster/title/year. *(Wireframe here)* 
-- **About** – The contact information about the development team.
-- **Movie Detail** – Poster, synopsis, average rating; reviews newest-first; add-review form. *(Wireframe here)*  
-- **Profile** – Basic info; user’s reviews. *(Wireframe here)*
+- **Home / Catalog** – Movie grid; top search bar; cards show poster/title/year. 
+- **About** – The contact information.
+- **Movie Detail** – Poster, synopsis, average rating; reviews newest-first; add-review form. 
+- **Statistic** – Basic info; user’s reviews. 
 
 ---
 
