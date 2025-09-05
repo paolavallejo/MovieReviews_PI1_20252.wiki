@@ -206,7 +206,7 @@ and share opinions.
 ### 1.1 Deployment Diagram
 <img alt="image" src="https://github.com/user-attachments/assets/e6de3ad4-ff37-4f80-9b85-12bff22911f7" style="max-width:100%; width:85%; height:auto;" />
 
-**Brief description:** 
+**Brief description.** 
 * Users on PC/mobile access the app via HTTP. 
 * The Django project runs on a Linux VM (GCP). 
 * OS tools: **Python**, **pip**, **git**. 
@@ -220,7 +220,8 @@ and share opinions.
 ### 1.2 Component Diagram  
 <img alt="image" src="https://github.com/user-attachments/assets/57af3c7a-e0a6-4dbb-a54c-3527c060c5af" style="max-width:100%; width:85%; height:auto;" />
 
-**Brief description.** Three Django apps expose their main endpoints:  
+**Brief description.** 
+Three Django apps expose their main endpoints:  
 - **news**: list news (most-recent first).  
 - **movie**: home, about, search by title, statistics (year/genre charts), detail + AI recommendation, newsletter signup, and review CRUD (create/update/delete).  
 - **accounts**: signup, login, logout.  
