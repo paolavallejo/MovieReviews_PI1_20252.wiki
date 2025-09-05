@@ -226,7 +226,7 @@ and share opinions.
 * **movie**: home, about, search by title, statistics (year/genre charts), detail + AI recommendation, newsletter signup, and review CRUD (create/update/delete). In **movies**, all movies are listed, movies can be searched by title, the *About* section is shown, and graphs of movie distribution by year and genre are available. Users can also subscribe via email. In **movies**, reviews and recommendations will also be managed. 
 * **accounts**: signup, login, logout. In **accounts**, authentication will be managed.
   
-**Note:** Red RF tags show which view satisfies each functional requirement. Requirements **FR10** and **FR17** correspond to Sprint 1. Requirements **FR7**, **FR11**, and **FR18** correspond to Sprint 2. The remaining requirements correspond to Sprint 3 and Sprint 4.
+*Note:* Red RF tags show which view satisfies each functional requirement. Requirements **FR10** and **FR17** correspond to Sprint 1. Requirements **FR7**, **FR11**, and **FR18** correspond to Sprint 2. The remaining requirements correspond to Sprint 3 and Sprint 4.
 
 ---
 
