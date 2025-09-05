@@ -220,17 +220,12 @@ and share opinions.
 ### 1.2 Component Diagram  
 <img alt="image" src="https://github.com/user-attachments/assets/57af3c7a-e0a6-4dbb-a54c-3527c060c5af" style="max-width:100%; width:85%; height:auto;" />
 
-**Brief description.** 
-Three Django apps expose their main endpoints:  
-- **news**: list news (most-recent first).  
-- **movie**: home, about, search by title, statistics (year/genre charts), detail + AI recommendation, newsletter signup, and review CRUD (create/update/delete).  
-- **accounts**: signup, login, logout.  
-Red RF tags show which view satisfies each functional requirement.
-
-In **news**, items are displayed in order from the most recent to the oldest.  
-In **movies**, all movies are listed, movies can be searched by title, the *About* section is shown, and graphs of movie distribution by year and genre are available. Users can also subscribe via email.  
-In **movies**, reviews and recommendations will also be managed.  
-In **accounts**, authentication will be managed.  
+**Brief description.**  
+* **news**: list news (most-recent first). In **news**, items are displayed in order from the most recent to the oldest.   
+* **movie**: home, about, search by title, statistics (year/genre charts), detail + AI recommendation, newsletter signup, and review CRUD (create/update/delete). In **movies**, all movies are listed, movies can be searched by title, the *About* section is shown, and graphs of movie distribution by year and genre are available. Users can also subscribe via email. In **movies**, reviews and recommendations will also be managed. 
+* **accounts**: signup, login, logout. In **accounts**, authentication will be managed.
+  
+**Note:** Red RF tags show which view satisfies each functional requirement.
 
 ---
 
