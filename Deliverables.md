@@ -215,6 +215,7 @@ and share opinions.
 * DB: **SQLite3**. 
 * External over HTTP: **Bootstrap** (UI) and **Gemini** (AI).
 
+**Note:** This diagram reflects the intention to deploy the project on GCP Server, although it currently runs on Django Server on localhost.
 ---
 
 ### 1.2 Component Diagram  
