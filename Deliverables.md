@@ -77,7 +77,7 @@ and share opinions.
 | FR8  | THE web application COULD PROVIDE THE users WITH THE ABILITY TO edit their profile information | Could | |
 | FR9  | THE Movie Reviews application SHALL update movie reviews in the database | Must | |
 | FR10 | THE Movie Reviews application SHALL display all movies | Must | <ul><li>- [x] S1</li></ul> |
-| FR11 | THE Movie Reviews application shall display a basic signup page | Must | |
+| FR11 | THE Movie Reviews application shall display a basic signup page | Must |<ul><li>- [ ] S2</li></ul> |
 | FR12 | IF the user is logged in, THEN THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO delete a movie review | Should | |
 | FR13 | IF the user is logged in, THEN THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO update a movie review | Should | |
 | FR14 | IF the user is logged in, THEN THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO create a movie review | Should | |
