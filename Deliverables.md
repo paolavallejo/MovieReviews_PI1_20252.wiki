@@ -206,7 +206,14 @@ and share opinions.
 ### 1.1 Deployment Diagram
 <img alt="image" src="https://github.com/user-attachments/assets/e6de3ad4-ff37-4f80-9b85-12bff22911f7" style="max-width:100%; width:85%; height:auto;" />
 
-**Brief description.** Users on PC/mobile access the app via HTTP. The Django project runs on a Linux VM (GCP). OS tools: **Python**, **pip**, **git**. Project deps from `requirements.txt`: **Django**, **Pillow**, **matplotlib**, **Gemini**. Apps: **movie**, **news**, **accounts**. DB: **SQLite3**. External over HTTP: **Bootstrap** (UI) and **Gemini** (AI).
+**Brief description:** 
+* Users on PC/mobile access the app via HTTP. 
+* The Django project runs on a Linux VM (GCP). 
+* OS tools: **Python**, **pip**, **git**. 
+* Project deps from `requirements.txt`: **Django**, **Pillow**, **matplotlib**, **Gemini**. 
+* Apps: **movie**, **news**, **accounts**. 
+* DB: **SQLite3**. 
+* External over HTTP: **Bootstrap** (UI) and **Gemini** (AI).
 
 ---
 
