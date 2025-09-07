@@ -51,3 +51,12 @@
 |--------|----------------------------|-----------------------|-----------------------|
 | **Paola** | • Initiated Sprint 2 planning<br>• Collected inputs for architecture diagrams | Needed clearer examples for deployment diagram | • Draft first version of **Deployment**, **Component**, and **Data** diagrams<br>• Refine Sprint 2 backlog scope |
 | **José**  | • Supported Sprint 2 planning discussions<br>• Organized requirement backlog for Sprint 2 | Some confusion in tool usage for diagramming | • Create initial sketches for **Deployment**, **Component**, and **Data** diagrams<br>• Align with Paola to consolidate diagrams for Deliverable 2 |
+
+---
+
+# Weekly 7 – 03 Sep 2025
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|----------------------------|-----------------------|-----------------------|
+| **Paola** | • Finalized first version of **Deployment**, **Component**, and **Data** diagrams<br>• Contributed to coding of assigned requirements | Adjustments needed in diagram consistency | • Validate diagrams with the team and refine details<br>• Advance implementation of Sprint 2 assigned requirements |
+| **José**  | • Completed consolidation of diagrams and uploaded them to the Wiki<br>• Started implementation of my assigned requirements | Small delays due to unclear dependencies | • Test and document finalized diagrams<br>• Continue coding Sprint 2 requirements and ensure alignment with backlog |
