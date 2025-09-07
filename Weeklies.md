@@ -42,3 +42,12 @@
 |--------|----------------------------|-----------------------|-----------------------|
 | **Paola** | • Took part in Sprint 1 review and closure<br>• Delivered the initial project pitch<br>• Presented personal Sprint 1 requirements<br>• Joined the retrospective with improvement ideas for Sprint 2 | Team communication gaps discussed in the retro | • Start Sprint 2 planning session<br>• Organize Sprint 2 requirements using the template and add to backlog<br>• Assign items and confirm due dates |
 | **José**  | • Participated in Sprint 1 review<br>• Supported the pitch and summarized key outcomes<br>• Presented my Sprint 1 requirements<br>• Shared feedback and proposals in the retrospective | Connectivity issues during the retro (traveling)<br>Commitment/communication issues highlighted for follow-up | • Finalize Sprint 2 backlog ordering<br>• Ensure each requirement has owner and acceptance checklist<br>• Send a recap to align the team on responsibilities |
+
+---
+
+# Weekly 6 – 27 Aug 2025
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|----------------------------|-----------------------|-----------------------|
+| **Paola** | • Initiated Sprint 2 planning<br>• Collected inputs for architecture diagrams | Needed clearer examples for deployment diagram | • Draft first version of **Deployment**, **Component**, and **Data** diagrams<br>• Refine Sprint 2 backlog scope |
+| **José**  | • Supported Sprint 2 planning discussions<br>• Organized requirement backlog for Sprint 2 | Some confusion in tool usage for diagramming | • Create initial sketches for **Deployment**, **Component**, and **Data** diagrams<br>• Align with Paola to consolidate diagrams for Deliverable 2 |
