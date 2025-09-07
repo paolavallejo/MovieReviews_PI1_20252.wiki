@@ -233,11 +233,28 @@ and share opinions.
 ### 1.3 Data Model
 <img width="1086" height="375" alt="image" src="https://github.com/user-attachments/assets/a710d24c-4604-4cf9-af24-853198cfd5d1" />
 
-**Brief description.** ER model with three entities:  
-- **Movie**: `id, title, description, image, url, genre, year`.  
-- **Review**: `id, text, date, watchAgain`, FK **user**, FK **movie**.  
-- **User**: `id, username, password`.  
-Relations: **Movie 1..N Review**, **User 1..N Review** (stored in SQLite3).
+**Brief description.**  
+The ER model defines the main entities of the system, their attributes, and the relationships between them. It is designed to support movie management, user reviews, and news publishing.
+
+---
+
+**Entities**  
+- **Movie**: `id, title, description, image, url, genre, year`  
+- **Review**: `id, text, date, watchAgain`, FK **user**, FK **movie**  
+- **User**: `id, username, password`  
+- **News**: `id, title, content, date`
+
+---
+
+**Relationships**  
+- **Movie 1..N Review**: A movie can have multiple reviews, but each review belongs to one specific movie.  
+- **User 1..N Review**: A user can write multiple reviews, but each review is linked to a single user.  
+
+---
+
+**Note.**  
+Up to this Sprint, only the **Movie** and **News** tables have been implemented. The other entities and relationships will be developed in future sprints.
+
 
 ---
 
@@ -262,10 +279,6 @@ Relations: **Movie 1..N Review**, **User 1..N Review** (stored in SQLite3).
 
 **Links**
 - **Repo:** https://github.com/paolavallejo/ MovieReviews_PI1_20252  
-- **Wiki:** https://github.com/paolavallejo/MovieReviews_PI1_20252/wiki  
-- **PRs:** https://github.com/paolavallejo/MovieReviews_PI1_20252/pulls  
-- **Issues:** https://github.com/paolavallejo/MovieReviews_PI1_20252/issues  
-- **Actions:** https://github.com/paolavallejo/MovieReviews_PI1_20252/actions
 
 **Branching & PRs**
 - Default branch: `main`  
@@ -299,13 +312,12 @@ Relations: **Movie 1..N Review**, **User 1..N Review** (stored in SQLite3).
 **José:** *José Duque – Backend & DevOps.*
 
 **1:00–2:20 – Solution & Design (Deliverable 2 focus)**  
-**José:** *Architecture: Nginx → Gunicorn → Django → PostgreSQL. Static via WhiteNoise.*  
+**José:** *Architecture: Django*  
 **Paola:** *Components: UI templates, Movie module, Reviews, Auth, and future API. Search is instant; reviews sort newest first.*  
-**José:** *Data model: `Movie`, `Review` and `User`. *
+**José:** *Data model: `Movie`. *
 
 **2:20–3:30 – Requirements Implemented in this Iteration**  
 **Paola (Must):** *Login/Logout; Movie catalog; Search by title; Detail with latest reviews.*  
-**José (Should/Could):** *Create review; Edit/Delete own review; News list.*
 
 **3:30–4:30 – Evidence Walkthrough (on screen)**  
 **José:** *Demo: search ‘Interstellar’ → detail → add review → appears instantly.*  
@@ -319,50 +331,7 @@ Relations: **Movie 1..N Review**, **User 1..N Review** (stored in SQLite3).
 
 ## 5. Project Management
 
-### 5.1 Weekly Meetings (Stand-ups)
-
-- **Week 1 (Aug 11–17)**  
-  - *Did:* Base project setup, models, initial templates.  
-  - *Doing:* Search + detail page.  
-  - *Blocks:* Sample data volume (fixed with small fixtures).
-
-- **Week 2 (Aug 18–24)**  
-  - *Did:* Reviews CRUD, auth flows.  
-  - *Doing:* News list, UI polish.  
-  - *Blocks:* None.
-
-- **Week 3 (Aug 25–31)**  
-  - *Did:* Admin setup, validations, smoke tests.  
-  - *Doing:* Video, wiki, mockups.  
-  - *Blocks:* Timeboxing for mockups.
-
-- **Week 5 (Aug 20)**  
-  - *Did:* Sprint 1 review and closure, initial pitch delivered, requirements for Sprint 1 presented, retrospective completed.  
-  - *Doing:* Organize and plan Sprint 2 backlog with owners and due dates.  
-  - *Blocks:* Connectivity issues during retrospective, team communication gaps identified.
-
-
-### 5.2 Sprint Retrospective (D2)
-- **Continue:** Short PRs, clear commit messages, pair reviews.  
-- **Start:** Small UI tests and lint in CI.  
-- **Stop:** Pushing directly to `main`.
-
-### 5.3 Class Deliverables
-- Linked in Wiki: Activities, Deliverables, Weeklies, Retrospectives. *(Add links on publish)*
-
-### 5.4 Requirements – Status & Owners (Sprint 2)
-- **Must**  
-  - Login/Logout – **Done** (José)  
-  - Catalog visible – **Done** (Paola)  
-  - Search by name – **Done** (José)  
-  - Detail with newest reviews – **Done** (Paola)
-- **Should/Could**  
-  - Create/Edit/Delete own review – **Done** (José)  
-
-  - News list – **Done** (Paola)  
-  - Profile edit (future) – **Planned** (Next Sprint)  
-  - Semantic search (future) – **Planned** (Next Sprint)  
-  - Admin dashboard – **Done** (José)
+-- https://github.com/paolavallejo/MovieReviews_PI1_20252/wiki/Weeklies
 
 ---
 
