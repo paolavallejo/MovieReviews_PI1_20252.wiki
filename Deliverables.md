@@ -86,7 +86,7 @@ and share opinions.
 | FR17 | THE Movie Reviews application SHALL PROVIDE THE user WITH THE ABILITY TO search movies by name | Must | <ul><li>- [x] S1</li></ul> |
 | FR18 | THE Movie Reviews application SHOULD generate statistical graphs about movies | Should | <ul><li>- [x] S2</li></ul> |
 | FR19 | THE Movie Reviews app COULD be able to read a valid credit card from a branch's dataphone | Won't | |
-| FR20 | THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO search movies by semantic similarity | Should | |
+| FR20 | THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO search movies by semantic similarity | Should | <ul><li>- [ ] S3</li></ul> |
 
 ### 3.2 Usability requirements
 
