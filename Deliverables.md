@@ -73,18 +73,18 @@ and share opinions.
 | FR4  | AFTER a user submits a new review THE system SHALL update the movie's review list with the new entry | Must | |
 | FR5  | THE Movie Reviews application COULD display information about its developers | Could | |
 | FR6  | THE web application SHALL support user authentication including sign-up functionality | Must | |
-| FR7  | THE system SHOULD display the most recent news first on the news page | Should |<ul><li>- [ ] S2</li></ul> |
+| FR7  | THE system SHOULD display the most recent news first on the news page | Should |<ul><li>- [x] S2</li></ul> |
 | FR8  | THE web application COULD PROVIDE THE users WITH THE ABILITY TO edit their profile information | Could | |
 | FR9  | THE Movie Reviews application SHALL update movie reviews in the database | Must | |
 | FR10 | THE Movie Reviews application SHALL display all movies | Must | <ul><li>- [x] S1</li></ul> |
-| FR11 | THE Movie Reviews application shall display a basic signup page | Must |<ul><li>- [ ] S2</li></ul> |
+| FR11 | THE Movie Reviews application shall display a basic signup page | Must |<ul><li>- [x] S2</li></ul> |
 | FR12 | IF the user is logged in, THEN THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO delete a movie review | Should | |
 | FR13 | IF the user is logged in, THEN THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO update a movie review | Should | |
 | FR14 | IF the user is logged in, THEN THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO create a movie review | Should | |
 | FR15 | THE Movie Reviews application SHALL PROVIDE THE user WITH THE ABILITY TO login to the application | Must | |
 | FR16 | THE Movie Reviews application SHALL PROVIDE THE user WITH THE ABILITY TO logout from the application | Must | |
 | FR17 | THE Movie Reviews application SHALL PROVIDE THE user WITH THE ABILITY TO search movies by name | Must | <ul><li>- [x] S1</li></ul> |
-| FR18 | THE Movie Reviews application SHOULD generate statistical graphs about movies | Should | <ul><li>- [ ] S2</li></ul> |
+| FR18 | THE Movie Reviews application SHOULD generate statistical graphs about movies | Should | <ul><li>- [x] S2</li></ul> |
 | FR19 | THE Movie Reviews app COULD be able to read a valid credit card from a branch's dataphone | Won't | |
 | FR20 | THE Movie Reviews application SHOULD PROVIDE THE user WITH THE ABILITY TO search movies by semantic similarity | Should | |
 
