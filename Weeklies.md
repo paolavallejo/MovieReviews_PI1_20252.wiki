@@ -60,3 +60,47 @@
 |--------|----------------------------|-----------------------|-----------------------|
 | **Paola** | • Finalized first version of **Deployment**, **Component**, and **Data** diagrams<br>• Contributed to coding of assigned requirements | Adjustments needed in diagram consistency | • Validate diagrams with the team and refine details<br>• Advance implementation of Sprint 2 assigned requirements |
 | **José**  | • Completed consolidation of diagrams and uploaded them to the Wiki<br>• Started implementation of my assigned requirements | Small delays due to unclear dependencies | • Test and document finalized diagrams<br>• Continue coding Sprint 2 requirements and ensure alignment with backlog |
+
+
+<!-- ===== wiki/Weeklies/Weekly-2025-09-10.md ===== -->
+
+# Weekly 8 – 10 Sep 2025
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|------------------------------|------------------------|-----------------------|
+| **Paola** | • Set up base template with Bootstrap, navbar and footer<br>• Wired home, movie list and movie detail routes<br>• Added basic auth flow (sign up / log in / log out) | Redirects after login needed polish | • Add flash messages and empty states<br>• Seed sample movies for demos |
+| **José**  | • Implemented movie listing + detail views and templates<br>• Initial search by title (icontains) | Case-insensitive and partial match checks | • Improve search UX and add pagination |
+
+---
+
+<!-- ===== wiki/Weeklies/Weekly-2025-09-17.md ===== -->
+
+# Weekly 9 – 17 Sep 2025
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|------------------------------|------------------------|-----------------------|
+| **Paola** | • Reviews: create/edit/delete restricted to authenticated users<br>• One-review-per-movie rule enforced at view level | Validation message duplicated on retry | • Centralize validation and show friendly alerts |
+| **José**  | • Implemented favourites toggle (‘Watch Again’) and badge on list/detail<br>• Search bar in navbar; basic no-results state | Duplicate favourites on rapid clicks | • Debounce/toggle hardening; add success/error toasts |
+
+---
+
+<!-- ===== wiki/Weeklies/Weekly-2025-09-24.md ===== -->
+
+# Weekly 10 – 24 Sep 2025
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|------------------------------|------------------------|-----------------------|
+| **Paola** | • Added **News** page (reverse-chron updates) and **About** page (team info)<br>• Registered core models in Admin for data checks | Admin thumbnails for posters pending | • Add lightweight poster preview and filters in Admin |
+| **José**  | • Hooked up image handling with Pillow; poster field shown on list/detail<br>• UI polish (cards, buttons, spacing) using Bootstrap 5 | Media path on Windows dev env | • Normalize media/static paths and document in README |
+
+---
+
+<!-- ===== wiki/Weeklies/Weekly-2025-10-01.md ===== -->
+
+# Weekly 11 – 01 Oct 2025
+
+| Member | 1. Work completed last week (incl. 02 Oct fixes) | 2. Issues / blockers? | 3. Plan for this week |
+|--------|---------------------------------------------------|------------------------|-----------------------|
+| **Paola** | • Protected create/edit/delete review endpoints (login required)<br>• Pagination on movie list; improved empty states<br>• Quick content pass on News timeline | Need a simple smoke test checklist | • Write basic smoke tests (auth, search, favourite, review) |
+| **José**  | • Consolidated templates into `base.html` + partials (navbar, messages)<br>• Final pass on favourites toggle + messages<br>• README ‘Quick Start’ verified end-to-end | None | • Add 404/500 pages and small style tweaks |
+
