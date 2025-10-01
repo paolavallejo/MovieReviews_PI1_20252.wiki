@@ -71,7 +71,7 @@ and share opinions.
 | FR2  | WHILE a user is on the movie details page THE system SHALL display the most recent reviews for that movie | Must | |
 | FR3  | IN CASE the "Watch Again" action IS INCLUDED THE Movie Reviews application SHALL PROVIDE the user WITH THE ABILITY TO mark a movie as a favorite indicating their appreciation for the movie | Must | |
 | FR4  | AFTER a user submits a new review THE system SHALL update the movie's review list with the new entry | Must | |
-| FR5  | THE Movie Reviews application COULD display information about its developers | Could | |
+| FR5  | THE Movie Reviews application COULD display information about its developers | Could | <ul><li>- [ ] S3</li></ul> |
 | FR6  | THE web application SHALL support user authentication including sign-up functionality | Must | |
 | FR7  | THE system SHOULD display the most recent news first on the news page | Should |<ul><li>- [x] S2</li></ul> |
 | FR8  | THE web application COULD PROVIDE THE users WITH THE ABILITY TO edit their profile information | Could | |
