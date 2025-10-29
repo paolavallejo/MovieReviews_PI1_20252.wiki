@@ -104,3 +104,48 @@
 | **Paola** | • Protected create/edit/delete review endpoints (login required)<br>• Pagination on movie list; improved empty states<br>• Quick content pass on News timeline | Need a simple smoke test checklist | • Write basic smoke tests (auth, search, favourite, review) |
 | **José**  | • Consolidated templates into `base.html` + partials (navbar, messages)<br>• Final pass on favourites toggle + messages<br>• README ‘Quick Start’ verified end-to-end | None | • Add 404/500 pages and small style tweaks |
 
+
+
+<!-- ===== wiki/Weeklies/Weekly-2025-10-08.md ===== -->
+
+# Weekly 12 – 08 Oct 2025
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|------------------------------|------------------------|-----------------------|
+| **Paola** | • Drafted **About** page structure and content (FR5)<br>• UI polish on movie cards and spacing<br>• Linked **About** from navbar | Need PO confirmation on team bio and contact lines | • Refine **About** copy and images<br>• Capture screenshots for Deliverable 3 (catalog, detail, news, charts) |
+| **José**  | • Verified Done items (FR10, FR17, FR-07, FR-18, FR-11) against acceptance checklist<br>• Minor fixes in charts legends and empty states | Axis labels overlap in small screens | • Add responsive tweaks to charts<br>• Write a short design note for FR20 options (TF-IDF baseline vs. embeddings) |
+
+---
+
+<!-- ===== wiki/Weeklies/Weekly-2025-10-15.md ===== -->
+
+# Weekly 13 – 15 Oct 2025
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|------------------------------|------------------------|-----------------------|
+| **Paola** | • Updated **About** visuals and layout (kept FR5 **In Progress**) <br>• Small improvements on News timeline readability | Need photo usage rights confirmation | • Send **About** to PO for review and approvals<br>• Prepare brand shots used in Deliverable 3 |
+| **José**  | • Spike for FR20: quick prototype of **semantic search** with TF-IDF + cosine on titles/descriptions (local notebook)<br>• Defined evaluation notes and sample queries | Mixed Spanish/English content affects ranking consistency | • Create `feature/semantic-search` branch (spike code, not enabled)<br>• Draft acceptance criteria and test set for FR20 |
+
+---
+
+<!-- ===== wiki/Weeklies/Weekly-2025-10-22.md ===== -->
+
+# Weekly 14 – 22 Oct 2025
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|------------------------------|------------------------|-----------------------|
+| **Paola** | • Applied PO comments on **About** copy and spacing<br>• Collected final UI screenshots (home, detail, news, charts, auth) for the wiki | Time to export consistent resolutions across pages | • Export screenshots at unified width and recheck contrasts |
+| **José**  | • Wrapped TF-IDF spike into a small service/helper (behind flag) for FR20<br>• README tweaks (media/static notes) | Package weight concerns if moving to embeddings later | • Document FR20 alternatives (baseline now; embeddings as future work)<br>• Keep FR20 in **Todo** for next sprint scope |
+
+---
+
+<!-- ===== wiki/Weeklies/Weekly-2025-10-29.md ===== -->
+
+# Weekly 15 – 29 Oct 2025
+
+| Member | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------|------------------------------|------------------------|-----------------------|
+| **Paola** | • Inserted screenshots into **Deliverable 3** and checked formatting in the wiki<br>• Final pass on **About** styles (still tracking FR5 as **In Progress** until final sign-off) | Large GIFs for demo exceed size limits | • Replace GIFs with static images or short external video link for the MVP demo |
+| **José**  | • Cleaned requirements and verified quick start in README<br>• Minor fix on ‘Watch Again’ feedback messages<br>• Created backlog follow-ups for FR20 sub-tasks | None | • Freeze current MVP for review<br>• Prepare short demo script aligned with Deliverable 3 |
+
+
