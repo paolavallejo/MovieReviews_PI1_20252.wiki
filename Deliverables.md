@@ -338,3 +338,178 @@ Up to this Sprint, only the **Movie** and **News** tables have been implemented.
 *Universidad EAFIT*
 
 </details>
+
+
+
+<details>
+<summary>Deliverable 3 – MVP</summary>
+
+---
+
+> **Repository:** https://github.com/paolavallejo/MovieReviews_PI1_20252  
+> **Wiki:** https://github.com/paolavallejo/MovieReviews_PI1_20252/wiki
+
+---
+
+## 1. Architecture & Data
+
+### 1.1. Deployment Diagram
+<img alt="image" src="https://github.com/user-attachments/assets/e6de3ad4-ff37-4f80-9b85-12bff22911f7" style="max-width:100%; width:85%; height:auto;" />
+
+**Stack & runtime (per repo):** Python 3.12, Django 5, Bootstrap 5, SQLite, Pillow ≥ 10
+
+**Changes in this sprint (vs. Deliverable 2):**
+- Hardened auth-only actions (create/edit/delete review).
+- Added “Watch Again” toggle on movie detail (favorites).
+- Organized media folder for posters and static assets.
+- Prepared deployment notes (env vars, `SECRET_KEY`, debug off).
+
+---
+
+### 1.2. Component Diagram
+<img alt="image" src="https://github.com/user-attachments/assets/57af3c7a-e0a6-4dbb-a54c-3527c060c5af" style="max-width:100%; width:85%; height:auto;" />
+
+**Module descriptions (brief):**
+- **movie**: list/search titles, detail page with poster/synopsis, “Watch Again” toggle.  
+- **reviews**: one review per user per film; create, edit, delete (auth-only).  
+- **news**: site updates sorted newest-first.  
+- **accounts**: email/password signup, login, logout using Django auth.
+
+**Changes in this sprint:**
+- Separated review logic clearly from movie listing.
+- Added constraint/validation for “one review per film per user”.
+- Linked “Watch Again” to user session/auth flows.
+
+---
+
+### 1.3. Data Model
+<img width="1086" height="375" alt="image" src="https://github.com/user-attachments/assets/a710d24c-4604-4cf9-af24-853198cfd5d1" />
+
+**Entities (current MVP):**
+- **Movie**: `id, title, description, image, url, genre, year`.
+- **Review**: `id, text, created_at, updated_at, watch_again(bool)`, FK `user`, FK `movie`.  
+- **User** (Django auth): `id, username, password, email`.  
+- **News**: `id, title, content, date`.
+
+**Relationships:**  
+- `Movie 1..N Review`; `User 1..N Review`.  
+- (Optional) `User 1..N WatchAgain` if modeled as separate table; else boolean per user-review.
+
+**Changes in this sprint:**
+- Enforced “one Review per (user, movie)” (unique constraint).
+- Added timestamps and “watch_again”.
+- News entity used for public timeline.
+
+---
+
+## 2. Corporate Image
+
+[**PLACEHOLDER — Insert brand logo (mark or logotype)**]
+
+<!-- UI screenshots reused from Deliverable 2 -->
+<img width="1480" height="779" alt="image" src="https://github.com/user-attachments/assets/042d986c-eaf6-4812-aa03-7a25b446f68f" />
+<img width="1473" height="713" alt="image" src="https://github.com/user-attachments/assets/b2651ce0-6695-481b-aefd-7e2aad7440f8" />
+<img width="1462" height="790" alt="image" src="https://github.com/user-attachments/assets/0627e1a7-3724-4365-89a2-73e779c3f303" />
+<img width="1402" height="740" alt="image" src="https://github.com/user-attachments/assets/e4e68a64-e887-442e-98e7-8225c3732ca6" />
+
+**Brand elements (now applied across templates):**
+- **Name:** *Movie Reviews*  
+- **Slogan:** *“Share sharp opinions, fast.”*  
+- **Palette:**  
+  - Primary: `#1E1B4B` (indigo)  
+  - Accent: `#FF5A5F` (punchy red)  
+  - Neutrals: `#111827` (near-black), `#F3F4F6` (light gray)  
+- **UI usage:** Bootstrap 5 components, clean cards for the catalog, timeline layout for News, and compact forms for auth & reviews.
+
+---
+
+## 3. Repository
+
+**What we updated for MVP:**
+- Commits from both members with clear messages (features, fixes, docs).  
+- `requirements.txt` includes baseline libs needed to run locally: **Django 5**, **Pillow ≥10** (Bootstrap via CDN).  
+- `README.md` has quick start (venv, install, migrate, run) and project structure.
+
+**Run instructions (from README):** clone → create venv → `pip install -r requirements.txt` → `python manage.py migrate` → `python manage.py runserver` → open `http://127.0.0.1:8000/`.
+
+**Repo map (short):** `movie/`, `moviereviews/`, `media/`, `manage.py`, `requirements.txt`.
+
+---
+
+## 4. Video
+
+**Link:** [**PLACEHOLDER — paste YouTube/Vimeo link with public access**]
+
+**Structure (4–5 minutes total):**
+1. **Pitch** (≈1:00) — problem & solution.  
+2. **Team** — names and roles.  
+3. **What we built** (≈1:00) — MVP requirements addressed.  
+4. **Evidence / Demo** (≈2:00) — search → detail → add/edit/delete review → “Watch Again” → News timeline → login/logout.  
+5. **PO / user perception** (≈1:00) — short quotes or on-screen notes.
+
+---
+
+## 5. Project Management
+
+### 5.1. Backlog (excerpt — MVP scope)
+
+| ID | Requirement (As a… I want… so that…) | Acceptance Criteria | Status | Tasks | Owner |
+|---|---|---|---|---|---|
+| FR1 | As a visitor, I can **browse movies** | Grid lists title/poster/year | Done | List view, template | Paola |
+| FR2 | As a user, I can **search titles** | Partial/Exact match returns results | Done | Search bar, queryset filter | José |
+| FR3 | As a user, I can **sign up / log in / log out** | Django auth working; feedback messages | Done | Forms, routes, messages | José |
+| FR4 | As a user, I can **see movie detail** | Detail page shows poster, synopsis | Done | Detail view, template | Paola |
+| FR5 | As a logged user, I can **create one review per film** | If review exists, prevent duplicate | Done | Model constraint, form, view | José |
+| FR6 | As a logged user, I can **edit/delete my review** | Only owner can modify | Done | Permissions, views, tests | José |
+| FR7 | As a logged user, I can **mark ‘Watch Again’** | Toggle persists and is visible in detail | Done | Field/flag + UI button | Paola |
+| FR8 | As a visitor, I can **read News** | Sorted newest-first | Done | News list, ordering | Paola |
+| FR9 | As a visitor, I can **read About** | Team section visible | Done | Static page | Paola |
+| FR10 | As admin, I can **manage content** | Admin can CRUD movies/news | Done | Admin config | José |
+
+*(Statuses reflect the current MVP feature set described in the repo.)*
+
+---
+
+### 5.2. Weekly Meetings (sample log)
+
+**Week Oct 06–12**  
+- *Paola:* Finished catalog grid & detail UI; next: News page; blockers: poster sizing.  
+- *José:* Set up auth & review model; next: unique-per-user constraint; blockers: none.
+
+**Week Oct 13–19**  
+- *Paola:* Implemented News timeline; next: polish forms; blockers: media paths.  
+- *José:* Review CRUD + permission checks; next: “Watch Again”; blockers: constraint testing.
+
+**Week Oct 20–26**  
+- *Paola:* Applied brand palette & spacing; next: video script; blockers: screenshots.  
+- *José:* Completed “Watch Again” + README; next: deploy prep; blockers: server access.
+
+[**PLACEHOLDER — Attach PO meeting screenshots/notes**]
+
+---
+
+### 5.3. Retrospective (Sprint Review follow-up)
+
+- **Continue:** small PRs with clear messages; keep acceptance criteria testable.  
+- **Start:** add smoke tests for critical flows (auth, review CRUD).  
+- **Stop:** styling in views; keep logic in views/models and style in templates/static.
+
+---
+
+## 6. Sprint Review
+
+- **Pitch (1 member):** Problem (noisy review sites) → Solution (clean, fast, trustworthy).  
+- **Demo (by members):**  
+  1) Search a movie → open detail.  
+  2) Login → create review → edit → delete (ownership checks).  
+  3) Toggle “Watch Again”.  
+  4) Show News newest-first and About page.
+
+**Note:** The in-class review will follow this script.  
+[**PLACEHOLDER — Add screenshots from the live demo**]
+
+---
+
+*Universidad EAFIT*
+
+</details>
